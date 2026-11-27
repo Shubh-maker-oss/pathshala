@@ -1,0 +1,812 @@
+{
+  "class": 10,
+  "books": {
+    "science": "Science",
+    "maths": "Mathematics",
+    "social_science": "India and the Contemporary World II / Contemporary India II / Democratic Politics II / Understanding Economic Development",
+    "english": "First Flight (+ Footprints Without Feet)",
+    "hindi": "Kshitij (+ Kritika)"
+  },
+  "subjects": {
+    "science": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Chemical Reactions and Equations",
+        "topics": [
+          "Chemical equations and balancing",
+          "Writing chemical equations and state symbols",
+          "Combination reactions and exothermic processes",
+          "Decomposition reactions and thermal breakdown",
+          "Electrolytic and photolytic decomposition",
+          "Displacement reactions and reactivity series",
+          "Double displacement and precipitation reactions",
+          "Oxidation and reduction in chemical reactions",
+          "Redox reactions in everyday life",
+          "Corrosion and methods of prevention",
+          "Rancidity and antioxidant preservation",
+          "Chapter revision and chemical reaction challenges"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Acids, Bases and Salts",
+        "topics": [
+          "Indicators and testing acids and bases",
+          "Properties of acids and bases",
+          "Reaction of acids with metals and carbonates",
+          "Neutralisation reaction and heat of reaction",
+          "What all acids and bases have in common",
+          "Dilution and concentration of acid solutions",
+          "pH scale and its importance in daily life",
+          "pH in human digestive system and tooth decay",
+          "Salts and common chemicals from sodium chloride",
+          "Baking soda and washing soda preparation",
+          "Plaster of Paris and water of crystallisation",
+          "Chapter revision and acid-base problem solving"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Metals and Non-metals",
+        "topics": [
+          "Physical properties of metals and non-metals",
+          "Chemical reactions of metals with oxygen and water",
+          "Reactions of metals with acids and solutions",
+          "Reactivity series and formation of ionic compounds",
+          "Properties of ionic compounds and lattice structure",
+          "Occurrence and extraction of metals",
+          "Enrichment of ores and roasting and calcination",
+          "Reduction of oxides to metals and refining",
+          "Electrolytic refining of impure metals",
+          "Corrosion and its prevention",
+          "Alloys and their composition and uses",
+          "Chapter revision and metallurgy challenges"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Carbon and its Compounds",
+        "topics": [
+          "Covalent bonding and electron dot structures",
+          "Versatile nature of carbon: catenation and tetravalency",
+          "Saturated and unsaturated hydrocarbons",
+          "Chains, branches and functional groups",
+          "Homologous series and nomenclature of carbon compounds",
+          "Combustion and oxidation of carbon compounds",
+          "Addition and substitution reactions",
+          "Ethanol: properties, reactions and industrial uses",
+          "Ethanoic acid: esterification and saponification",
+          "Soaps and detergents: structure and cleansing action",
+          "Hard water versus soft water with detergents",
+          "Chapter revision and organic chemistry challenges"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Life Processes",
+        "topics": [
+          "Nutrition in plants and animals",
+          "Respiration in living organisms",
+          "Human digestive system and nutrient absorption",
+          "Aerobic and anaerobic cellular respiration",
+          "Human respiratory tract and gaseous exchange",
+          "Transportation in human beings and blood circulation",
+          "Structure and working of the human heart",
+          "Transportation of water and food in plants",
+          "Excretion in human beings and structure of nephron",
+          "Urine formation and artificial kidney dialysis",
+          "Excretion in plants and metabolic wastes",
+          "Chapter revision and life processes challenges"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Control and Coordination",
+        "topics": [
+          "Nervous system and structure of neuron",
+          "Transmission of nerve impulses and synapse",
+          "Reflex actions and the reflex arc",
+          "Human brain: structure, lobes and functions",
+          "Protection of brain and central nervous system",
+          "Coordination in plants and plant movements",
+          "Tropic and nastic movements in plants",
+          "Plant hormones and growth regulation",
+          "Hormones in animals and endocrine glands",
+          "Thyroid, pituitary and adrenal glands",
+          "Pancreas, insulin and feedback mechanism",
+          "Chapter revision and neural-endocrine challenges"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "How do Organisms Reproduce?",
+        "topics": [
+          "Importance of variation and DNA copying",
+          "Modes of asexual reproduction: fission and budding",
+          "Spore formation, regeneration and fragmentation",
+          "Vegetative propagation in plants and layering",
+          "Sexual reproduction in flowering plants",
+          "Pollination, fertilisation and seed formation",
+          "Human male reproductive system",
+          "Human female reproductive system",
+          "Fertilisation and embryonic development",
+          "Menstrual cycle and reproductive health",
+          "Contraceptive methods and birth control",
+          "Chapter revision and reproduction challenges"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Heredity",
+        "topics": [
+          "Accumulation of variation during reproduction",
+          "Mendel's experiments and laws of inheritance",
+          "Monohybrid cross and law of segregation",
+          "Dihybrid cross and law of independent assortment",
+          "Expression of traits and dominant versus recessive genes",
+          "Chromosomes, genes and DNA structure",
+          "Sex determination in human beings",
+          "Environmental versus genetic sex determination",
+          "Inheritance patterns and pedigree reasoning",
+          "Mutations and variations in populations",
+          "Mendelian genetics problem solving",
+          "Chapter revision and heredity challenges"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "Light – Reflection and Refraction",
+        "topics": [
+          "Laws of reflection and plane mirrors",
+          "Spherical mirrors: concave and convex mirrors",
+          "Ray diagrams for concave and convex mirrors",
+          "Mirror formula and magnification",
+          "Sign convention for spherical mirrors and numericals",
+          "Refraction of light and refractive index",
+          "Refraction through a rectangular glass slab",
+          "Lenses: convex and concave ray diagrams",
+          "Lens formula, magnification and sign convention",
+          "Power of a lens and combination of lenses",
+          "Real-life applications of mirrors and lenses",
+          "Chapter revision and optics numericals challenge"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "The Human Eye and the Colourful World",
+        "topics": [
+          "Structure and working of the human eye",
+          "Power of accommodation and range of vision",
+          "Myopia: cause and optical correction",
+          "Hypermetropia and presbyopia and their correction",
+          "Refraction of light through a triangular glass prism",
+          "Dispersion of white light and rainbow formation",
+          "Atmospheric refraction and twinkling of stars",
+          "Advanced sunrise and delayed sunset",
+          "Scattering of light and Tyndall effect",
+          "Why the sky is blue and red sunset",
+          "Vision defects and corrective optics numericals",
+          "Chapter revision and optical phenomena challenges"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 1,
+        "title": "Electricity",
+        "topics": [
+          "Electric current and potential difference",
+          "Ohm's law and resistance",
+          "Factors affecting resistance and resistivity",
+          "Resistors in series combinations",
+          "Resistors in parallel combinations",
+          "Equivalent resistance in complex circuits",
+          "Heating effect of electric current and Joule's law",
+          "Electric power and energy consumption formulas",
+          "Commercial unit of electrical energy and billing",
+          "Domestic electric circuits and safety devices",
+          "Circuit troubleshooting and numerical problem solving",
+          "Chapter revision and electrical circuit challenges"
+        ]
+      },
+      {
+        "no": 12,
+        "part": 1,
+        "title": "Magnetic Effects of Electric Current",
+        "topics": [
+          "Magnetic field lines and their properties",
+          "Magnetic field around a straight current conductor",
+          "Right-hand thumb rule and magnetic field in loops",
+          "Magnetic field inside a current-carrying solenoid",
+          "Electromagnets and permanent magnets",
+          "Force on a current conductor in a magnetic field",
+          "Fleming's left-hand rule and principle of electric motor",
+          "Electromagnetic induction and Faraday's observations",
+          "Fleming's right-hand rule and induced current",
+          "Direct current versus alternating current",
+          "Domestic electric circuits, earth wire and fuses",
+          "Chapter revision and electromagnetism challenges"
+        ]
+      },
+      {
+        "no": 13,
+        "part": 1,
+        "title": "Our Environment",
+        "topics": [
+          "Ecosystem components: biotic and abiotic factors",
+          "Producers, consumers and decomposers in an ecosystem",
+          "Food chains, food webs and ecological balance",
+          "Trophic levels and the ten percent energy flow law",
+          "Biological magnification of harmful chemicals",
+          "Ozone layer: formation and UV shielding importance",
+          "Ozone depletion and international chlorofluorocarbon ban",
+          "Biodegradable versus non-biodegradable wastes",
+          "Solid waste management techniques and recycling",
+          "Plastic pollution and eco-friendly alternatives",
+          "Human impact on local and global ecosystems",
+          "Chapter revision and environmental case study challenges"
+        ]
+      }
+    ],
+    "maths": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Real Numbers",
+        "topics": [
+          "Fundamental Theorem of Arithmetic",
+          "Revisiting irrational numbers and proofs",
+          "Applications of HCF and LCM"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Polynomials",
+        "topics": [
+          "Geometrical meaning of the zeroes of a polynomial",
+          "Relationship between zeroes and coefficients of quadratic polynomials",
+          "Forming polynomials from sum and product of zeroes"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Pair of Linear Equations in Two Variables",
+        "topics": [
+          "Graphical method of finding solutions",
+          "Substitution method",
+          "Elimination method",
+          "Word problems on linear equations"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Quadratic Equations",
+        "topics": [
+          "Standard form and factorization method",
+          "Quadratic formula and nature of roots",
+          "Applications and real-life word problems"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Arithmetic Progressions",
+        "topics": [
+          "nth term of an AP",
+          "Sum of first n terms of an AP",
+          "Word problems on arithmetic progressions"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Triangles",
+        "topics": [
+          "Similar figures and Basic Proportionality Theorem",
+          "Criteria for similarity of triangles (AAA, SSS, SAS)",
+          "Proofs and problem-solving using triangle similarity"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Coordinate Geometry",
+        "topics": [
+          "Distance formula and applications",
+          "Section formula and midpoint formula",
+          "Geometric problems on coordinate plane"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Introduction to Trigonometry",
+        "topics": [
+          "Trigonometric ratios of acute angles",
+          "Trigonometric ratios of specific angles (0°, 30°, 45°, 60°, 90°)",
+          "Trigonometric identities and proofs"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "Some Applications of Trigonometry",
+        "topics": [
+          "Angles of elevation and depression",
+          "Heights and distances with single observer point",
+          "Heights and distances involving two observations"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "Circles",
+        "topics": [
+          "Tangent to a circle and point of contact",
+          "Number of tangents from a point on a circle",
+          "Theorems on tangents and proofs"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 1,
+        "title": "Areas Related to Circles",
+        "topics": [
+          "Perimeter and area of a circle review",
+          "Areas of sector and segment of a circle",
+          "Areas of combinations of plane figures"
+        ]
+      },
+      {
+        "no": 12,
+        "part": 1,
+        "title": "Surface Areas and Volumes",
+        "topics": [
+          "Surface area of combination of solids",
+          "Volume of combination of solids",
+          "Conversion of solid from one shape to another"
+        ]
+      },
+      {
+        "no": 13,
+        "part": 1,
+        "title": "Statistics",
+        "topics": [
+          "Mean of grouped data (Direct and Assumed Mean methods)",
+          "Mode of grouped data",
+          "Median of grouped data"
+        ]
+      },
+      {
+        "no": 14,
+        "part": 1,
+        "title": "Probability",
+        "topics": [
+          "Theoretical probability and elementary events",
+          "Complementary events and impossible events",
+          "Problems on coins, dice, and deck of cards"
+        ]
+      }
+    ],
+    "social_science": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "The Rise of Nationalism in Europe",
+        "topics": [
+          "French Revolution and the idea of the nation",
+          "The making of nationalism in Europe",
+          "The age of revolutions: 1830–1848",
+          "Unification of Germany and Italy"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Nationalism in India",
+        "topics": [
+          "First World War, Khilafat and Non-Cooperation",
+          "Differing strands within the movement",
+          "Towards Civil Disobedience and Salt March",
+          "Sense of collective belonging"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "The Making of a Global World",
+        "topics": [
+          "The pre-modern world and silk routes",
+          "The nineteenth century (1815–1914) global economy",
+          "The inter-war economy and Great Depression",
+          "Rebuilding a world economy: post-war era"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "The Age of Industrialisation",
+        "topics": [
+          "Before the Industrial Revolution (Proto-industrialisation)",
+          "Hand labour and steam power",
+          "Industrialisation in the colonies and Indian weavers",
+          "Market for goods and advertising"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Print Culture and the Modern World",
+        "topics": [
+          "The first printed books and print in Europe",
+          "The print revolution and reading public",
+          "Religious debates and the fear of print",
+          "India and the world of print"
+        ]
+      },
+      {
+        "no": 1,
+        "part": 2,
+        "title": "Resources and Development",
+        "topics": [
+          "Types and development of resources",
+          "Resource planning in India and conservation",
+          "Land resources and land utilisation",
+          "Soil types, erosion and soil conservation"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 2,
+        "title": "Forest and Wildlife Resources",
+        "topics": [
+          "Flora and fauna in India",
+          "Classification of species and causes of depletion",
+          "Conservation of forest and wildlife in India",
+          "Community and conservation movements"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 2,
+        "title": "Water Resources",
+        "topics": [
+          "Water scarcity and need for water conservation",
+          "Multi-purpose river projects and integrated water management",
+          "Rainwater harvesting techniques"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 2,
+        "title": "Agriculture",
+        "topics": [
+          "Types of farming in India",
+          "Cropping patterns (Rabi, Kharif, Zaid) and major crops",
+          "Technological and institutional reforms",
+          "Contribution of agriculture to national economy"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 2,
+        "title": "Minerals and Energy Resources",
+        "topics": [
+          "What is a mineral and mode of occurrence",
+          "Ferrous and non-ferrous minerals",
+          "Conventional sources of energy",
+          "Non-conventional sources of energy and conservation"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 2,
+        "title": "Manufacturing Industries",
+        "topics": [
+          "Importance of manufacturing and industrial location",
+          "Agro-based industries (textile, sugar)",
+          "Mineral-based industries (iron and steel, chemical)",
+          "Industrial pollution and environmental degradation"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 2,
+        "title": "Lifelines of National Economy",
+        "topics": [
+          "Roadways and railways transport",
+          "Pipelines and waterways transport",
+          "Airways and communication networks",
+          "International trade and tourism as a trade"
+        ]
+      },
+      {
+        "no": 1,
+        "part": 3,
+        "title": "Power-sharing",
+        "topics": [
+          "Case studies of Belgium and Sri Lanka",
+          "Majoritarianism versus power accommodation",
+          "Why power-sharing is desirable",
+          "Forms of power-sharing"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 3,
+        "title": "Federalism",
+        "topics": [
+          "What is federalism and key features",
+          "What makes India a federal country",
+          "How federalism is practiced in India",
+          "Decentralisation in India"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 3,
+        "title": "Gender, Religion and Caste",
+        "topics": [
+          "Gender division and women's political representation",
+          "Religion, communalism and politics",
+          "Caste and politics in India"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 3,
+        "title": "Political Parties",
+        "topics": [
+          "Why do we need political parties and their functions",
+          "How many parties should we have (Party systems)",
+          "National parties and regional parties in India",
+          "Challenges to political parties and reform measures"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 3,
+        "title": "Outcomes of Democracy",
+        "topics": [
+          "How do we assess democracy's outcomes",
+          "Accountable, responsive and legitimate government",
+          "Economic growth, reduction of inequality and poverty",
+          "Accommodation of social diversity and dignity of citizens"
+        ]
+      },
+      {
+        "no": 1,
+        "part": 4,
+        "title": "Development",
+        "topics": [
+          "What development promises: different people, different goals",
+          "Income and other goals",
+          "National development and comparing countries",
+          "Public facilities and sustainability of development"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 4,
+        "title": "Sectors of the Indian Economy",
+        "topics": [
+          "Primary, secondary and tertiary sectors",
+          "Comparing the three sectors and GDP contribution",
+          "Where are most people employed and creating employment",
+          "Division of sectors as organised and unorganised, public and private"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 4,
+        "title": "Money and Credit",
+        "topics": [
+          "Money as a medium of exchange and modern forms of money",
+          "Loan activities of banks and terms of credit",
+          "Formal and informal credit sectors in India",
+          "Self-Help Groups (SHGs) for the poor"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 4,
+        "title": "Globalisation and the Indian Economy",
+        "topics": [
+          "Production across countries and multinational corporations",
+          "Interlinking production across countries",
+          "Factors enabling globalisation (technology and liberalisation)",
+          "World Trade Organisation and impact of globalisation in India"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 4,
+        "title": "Consumer Rights",
+        "topics": [
+          "The consumer in the marketplace",
+          "Consumer movement and Consumer Protection Act (COPRA)",
+          "Rights of consumers and consumer forums",
+          "Taking the consumer movement forward"
+        ]
+      }
+    ],
+    "english": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "A Letter to God",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Nelson Mandela: Long Walk to Freedom",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Two Stories about Flying",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "From the Diary of Anne Frank",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Glimpses of India",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Mijbil the Otter",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Madam Rides the Bus",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "The Sermon at Benares",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "The Proposal",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      }
+    ],
+    "hindi": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "पद",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "राम-लक्ष्मण-परशुराम संवाद",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "सवैया और कवित्त",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "आत्मकथ्य",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "उत्साह और अट नहीं रही है",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "यह दंतुरहित मुस्कान और फसल",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "छाया मत छूना",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "कन्यादान",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "संगतकार",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "नेताजी का चश्मा",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 11,
+        "part": 1,
+        "title": "बालगोबिन भगत",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 12,
+        "part": 1,
+        "title": "लखनवी अंदाज़",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 13,
+        "part": 1,
+        "title": "मानवीय करुणा की दिव्य चमक",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 14,
+        "part": 1,
+        "title": "एक कहानी यह भी",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 15,
+        "part": 1,
+        "title": "स्त्री शिक्षा के विरोधी कुतर्कों का खंडन",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 16,
+        "part": 1,
+        "title": "नौबतखाने में इबादत",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 17,
+        "part": 1,
+        "title": "संस्कृति",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 18,
+        "part": 1,
+        "title": "बड़े भाई साहब",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      }
+    ]
+  }
+}

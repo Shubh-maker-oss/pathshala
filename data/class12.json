@@ -1,0 +1,1274 @@
+{
+  "class": 12,
+  "books": {
+    "physics": "Physics Part I and II",
+    "chemistry": "Chemistry Part I and II",
+    "maths": "Mathematics Part I and II",
+    "biology": "Biology",
+    "accountancy": "Accountancy Part 1 and 2",
+    "business_studies": "Business Studies Part I and II",
+    "economics": "Introductory Macroeconomics / Indian Economic Development",
+    "history": "Themes in Indian History Part I, II and III",
+    "political_science": "Contemporary World Politics / Politics in India since Independence"
+  },
+  "subjects": {
+    "physics": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Electric Charges and Fields",
+        "topics": [
+          "Electric charges and conservation of charge",
+          "Coulomb's law and superposition principle",
+          "Electric field and field lines",
+          "Electric flux and Gauss's law with applications"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Electrostatic Potential and Capacitance",
+        "topics": [
+          "Electric potential and potential difference",
+          "Potential due to a point charge and dipole",
+          "Equipotential surfaces and electrostatic shielding",
+          "Capacitors, capacitance and combination of capacitors",
+          "Energy stored in a capacitor"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Current Electricity",
+        "topics": [
+          "Electric current and drift velocity",
+          "Ohm's law, electrical resistance and resistivity",
+          "Temperature dependence of resistance and cells in series/parallel",
+          "Kirchhoff's rules and Wheatstone bridge"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Moving Charges and Magnetism",
+        "topics": [
+          "Magnetic force and Lorentz force",
+          "Biot-Savart law and applications",
+          "Ampere's circuital law and solenoid",
+          "Force between parallel currents and torque on a magnetic dipole",
+          "Moving coil galvanometer"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Magnetism and Matter",
+        "topics": [
+          "Bar magnet as an equivalent solenoid",
+          "Earth's magnetic field and magnetic elements",
+          "Magnetic properties of materials: dia, para and ferromagnetic",
+          "Permanent magnets and electromagnets"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Electromagnetic Induction",
+        "topics": [
+          "Magnetic flux and Faraday's laws of induction",
+          "Lenz's law and motional electromotive force",
+          "Eddy currents and self/mutual inductance",
+          "AC generator"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Alternating Current",
+        "topics": [
+          "AC voltage applied to resistor, inductor and capacitor",
+          "LCR series circuit, resonance and power factor",
+          "LC oscillations",
+          "Transformers"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Electromagnetic Waves",
+        "topics": [
+          "Displacement current",
+          "Characteristics of electromagnetic waves",
+          "Electromagnetic spectrum and applications"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 2,
+        "title": "Ray Optics and Optical Instruments",
+        "topics": [
+          "Reflection, refraction and total internal reflection",
+          "Refraction at spherical surfaces and lenses",
+          "Refraction through a prism and dispersion",
+          "Optical instruments: microscope and astronomical telescope"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 2,
+        "title": "Wave Optics",
+        "topics": [
+          "Huygens' principle and wavefronts",
+          "Interference of light and Young's double slit experiment",
+          "Diffraction of light at a single slit",
+          "Polarisation of light"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 2,
+        "title": "Dual Nature of Radiation and Matter",
+        "topics": [
+          "Photoelectric effect and experimental observations",
+          "Einstein's photoelectric equation",
+          "de Broglie hypothesis and wave nature of matter",
+          "Davisson and Germer experiment"
+        ]
+      },
+      {
+        "no": 12,
+        "part": 2,
+        "title": "Atoms",
+        "topics": [
+          "Alpha-particle scattering experiment and Rutherford model",
+          "Bohr model of the hydrogen atom",
+          "Energy levels and hydrogen emission spectrum",
+          "de Broglie's explanation of Bohr's second postulate"
+        ]
+      },
+      {
+        "no": 13,
+        "part": 2,
+        "title": "Nuclei",
+        "topics": [
+          "Atomic mass, size of nucleus and nuclear density",
+          "Mass defect, binding energy and nuclear forces",
+          "Radioactivity and radioactive decay laws",
+          "Nuclear fission and nuclear fusion"
+        ]
+      },
+      {
+        "no": 14,
+        "part": 2,
+        "title": "Semiconductor Electronics",
+        "topics": [
+          "Energy bands in solids: metals, semiconductors and insulators",
+          "Intrinsic and extrinsic semiconductors",
+          "p-n junction diode: forward and reverse bias",
+          "Diode as a rectifier and special purpose diodes"
+        ]
+      }
+    ],
+    "chemistry": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Solutions",
+        "topics": [
+          "Types of solutions and expression of concentration",
+          "Solubility of solids and gases in liquids: Henry's law",
+          "Vapour pressure of liquid solutions and Raoult's law",
+          "Colligative properties and determination of molar mass",
+          "Abnormal molar mass and van 't Hoff factor"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Electrochemistry",
+        "topics": [
+          "Galvanic cells and standard electrode potential",
+          "Nernst equation and equilibrium constant",
+          "Conductance of electrolytic solutions and Kohlrausch's law",
+          "Electrolytic cells and Faraday's laws of electrolysis",
+          "Batteries, fuel cells and corrosion"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Chemical Kinetics",
+        "topics": [
+          "Rate of a reaction and factors influencing reaction rate",
+          "Rate law, order of reaction and molecularity",
+          "Integrated rate equations for zero and first order reactions",
+          "Temperature dependence of reaction rates: Arrhenius equation",
+          "Collision theory of chemical reactions"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "The d- and f-Block Elements",
+        "topics": [
+          "General properties of transition elements (d-block)",
+          "Trends in ionic radii, oxidation states and ionization enthalpies",
+          "Preparation and properties of KMnO4 and K2Cr2O7",
+          "Lanthanoids: electronic configuration, oxidation states and contraction",
+          "Actinoids: general characteristics and comparison with lanthanoids"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Coordination Compounds",
+        "topics": [
+          "Werner's coordination theory and basic terminology",
+          "Nomenclature and isomerism in coordination compounds",
+          "Bonding in coordination compounds: Valence Bond Theory",
+          "Crystal Field Theory (CFT) and colours of complexes",
+          "Importance and applications of coordination compounds"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 2,
+        "title": "Haloalkanes and Haloarenes",
+        "topics": [
+          "Classification, nomenclature and nature of C-X bond",
+          "Methods of preparation of haloalkanes and haloarenes",
+          "Physical and chemical properties: SN1 and SN2 mechanisms",
+          "Polyhalogen compounds and their environmental effects"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 2,
+        "title": "Alcohols, Phenols and Ethers",
+        "topics": [
+          "Classification and IUPAC nomenclature",
+          "Methods of preparation of alcohols, phenols and ethers",
+          "Physical properties and acidity of alcohols and phenols",
+          "Chemical reactions: esterification, dehydration and oxidation",
+          "Electrophilic substitution reactions of phenols and cleavage of ethers"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 2,
+        "title": "Aldehydes, Ketones and Carboxylic Acids",
+        "topics": [
+          "Nomenclature and structure of carbonyl and carboxyl groups",
+          "Methods of preparation of aldehydes and ketones",
+          "Nucleophilic addition reactions and oxidation/reduction",
+          "Preparation, acidic nature and chemical reactions of carboxylic acids"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 2,
+        "title": "Amines",
+        "topics": [
+          "Structure, classification and nomenclature of amines",
+          "Preparation of primary, secondary and tertiary amines",
+          "Physical properties and basic character of amines",
+          "Chemical reactions of amines and Hinsberg test",
+          "Diazonium salts: preparation and synthetic applications"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 2,
+        "title": "Biomolecules",
+        "topics": [
+          "Carbohydrates: classification, monosaccharides and structure of glucose",
+          "Proteins: amino acids, peptide bond and protein structures",
+          "Enzymes and vitamins: classification and biological functions",
+          "Nucleic acids: chemical composition and double helix structure of DNA"
+        ]
+      }
+    ],
+    "maths": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Relations and Functions",
+        "topics": [
+          "Types of relations: reflexive, symmetric, transitive and equivalence",
+          "Types of functions: one-one, onto and bijective functions",
+          "Composition of functions and invertible functions",
+          "Binary operations"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Inverse Trigonometric Functions",
+        "topics": [
+          "Definition, range, domain and principal value branches",
+          "Graphs of inverse trigonometric functions",
+          "Properties of inverse trigonometric functions"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Matrices",
+        "topics": [
+          "Concept, notation, order, equality and types of matrices",
+          "Operations on matrices: addition, scalar multiplication and matrix multiplication",
+          "Transpose of a matrix, symmetric and skew-symmetric matrices",
+          "Invertible matrices and elementary row operations"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Determinants",
+        "topics": [
+          "Determinant of a square matrix up to 3x3",
+          "Properties of determinants",
+          "Minors, cofactors and applications in finding area of a triangle",
+          "Adjoint and inverse of a square matrix",
+          "Solving systems of linear equations using matrix method"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Continuity and Differentiability",
+        "topics": [
+          "Continuity of functions at a point and on an interval",
+          "Differentiability, chain rule and derivative of implicit functions",
+          "Derivatives of inverse trigonometric and exponential/logarithmic functions",
+          "Logarithmic differentiation and parametric forms",
+          "Second order derivatives and mean value theorems"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Application of Derivatives",
+        "topics": [
+          "Rate of change of quantities",
+          "Increasing and decreasing functions",
+          "Tangents and normals",
+          "Maxima and minima: first and second derivative tests"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 2,
+        "title": "Integrals",
+        "topics": [
+          "Integration as inverse process of differentiation",
+          "Methods of integration: substitution, partial fractions and parts",
+          "Definite integrals as the limit of a sum",
+          "Fundamental theorem of calculus and basic properties of definite integrals"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 2,
+        "title": "Application of Integrals",
+        "topics": [
+          "Area under simple curves: lines, parabolas and circles",
+          "Area bounded by standard curves",
+          "Area between two curves"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 2,
+        "title": "Differential Equations",
+        "topics": [
+          "Basic concepts: order, degree and general vs particular solutions",
+          "Formation of differential equations",
+          "Separation of variables method",
+          "Homogeneous and first order linear differential equations"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 2,
+        "title": "Vector Algebra",
+        "topics": [
+          "Vectors and scalars, magnitude and direction of a vector",
+          "Direction cosines and direction ratios of a vector",
+          "Types of vectors and addition/multiplication by scalar",
+          "Scalar (dot) product and vector (cross) product of vectors"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 2,
+        "title": "Three Dimensional Geometry",
+        "topics": [
+          "Direction cosines and direction ratios of a line joining two points",
+          "Cartesian and vector equations of a line",
+          "Angle between two lines and shortest distance between skew lines",
+          "Cartesian and vector equations of a plane and coplanarity"
+        ]
+      },
+      {
+        "no": 12,
+        "part": 2,
+        "title": "Linear Programming",
+        "topics": [
+          "Introduction, terminology and formulation of linear programming problem",
+          "Graphical method of solving linear programming problems",
+          "Different types of linear programming problems: diet, manufacturing and transport"
+        ]
+      },
+      {
+        "no": 13,
+        "part": 2,
+        "title": "Probability",
+        "topics": [
+          "Conditional probability and multiplication theorem on probability",
+          "Independent events",
+          "Bayes' theorem and total probability",
+          "Random variables and their probability distributions",
+          "Bernoulli trials and binomial distribution"
+        ]
+      }
+    ],
+    "biology": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Sexual Reproduction in Flowering Plants",
+        "topics": [
+          "Flower structure and development of male and female gametophytes",
+          "Pollination: types, agencies and outbreeding devices",
+          "Pollen-pistil interaction and double fertilisation",
+          "Development of endosperm, embryo, seed and fruit formation"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Human Reproduction",
+        "topics": [
+          "Male and female reproductive systems and microscopic anatomy",
+          "Gametogenesis: spermatogenesis and oogenesis",
+          "Menstrual cycle, fertilisation and implantation",
+          "Pregnancy, placenta formation, parturition and lactation"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Reproductive Health",
+        "topics": [
+          "Need for reproductive health and population explosion",
+          "Contraceptive methods: natural, barrier, hormonal and surgical",
+          "Medical Termination of Pregnancy (MTP) and STDs",
+          "Infertility and Assisted Reproductive Technologies (ART)"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Principles of Inheritance and Variation",
+        "topics": [
+          "Mendelian inheritance and laws of inheritance",
+          "Deviations from Mendelism: incomplete dominance, codominance and pleiotropy",
+          "Chromosomal theory of inheritance and linkage/crossing over",
+          "Sex determination in humans, birds and honeybees",
+          "Mendelian and chromosomal disorders in humans"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Molecular Basis of Inheritance",
+        "topics": [
+          "Structure of DNA and RNA and packaging of DNA helix",
+          "Search for genetic material and DNA replication",
+          "Transcription, genetic code and translation",
+          "Regulation of gene expression and lac operon",
+          "Human Genome Project and DNA fingerprinting"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Evolution",
+        "topics": [
+          "Origin of life and biological evolution",
+          "Evidences for evolution: paleontological, comparative anatomy and embryological",
+          "Darwin's contribution, modern synthetic theory and natural selection",
+          "Hardy-Weinberg principle and adaptive radiation",
+          "Origin and evolution of man"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Human Health and Disease",
+        "topics": [
+          "Common infectious diseases in humans: pathogens and prevention",
+          "Immunity: innate, acquired, active, passive and vaccination",
+          "Allergies, autoimmunity and immune system in the body",
+          "AIDS and cancer: causes, detection and treatment",
+          "Drugs and alcohol abuse: addiction, dependence and prevention"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Microbes in Human Welfare",
+        "topics": [
+          "Microbes in household products and industrial production",
+          "Microbes in sewage treatment and biogas production",
+          "Microbes as biocontrol agents and biofertilisers"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "Biotechnology: Principles and Processes",
+        "topics": [
+          "Principles of biotechnology and genetic engineering",
+          "Tools of recombinant DNA technology: restriction enzymes, vectors and hosts",
+          "Processes of recombinant DNA technology: isolation, amplification and insertion",
+          "Bioreactors and downstream processing"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "Biotechnology and its Applications",
+        "topics": [
+          "Biotechnological applications in agriculture: Bt crops and RNA interference",
+          "Biotechnological applications in medicine: genetically engineered insulin and gene therapy",
+          "Transgenic animals and their uses",
+          "Ethical issues, biopiracy and patenting"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 1,
+        "title": "Organisms and Populations",
+        "topics": [
+          "Organism and its environment: abiotic factors and adaptations",
+          "Populations: population attributes, growth models and age pyramids",
+          "Population interactions: mutualism, competition, predation and parasitism"
+        ]
+      },
+      {
+        "no": 12,
+        "part": 1,
+        "title": "Ecosystem",
+        "topics": [
+          "Ecosystem structure, productivity and decomposition",
+          "Energy flow and ecological pyramids",
+          "Ecological succession",
+          "Nutrient cycling and ecosystem services"
+        ]
+      },
+      {
+        "no": 13,
+        "part": 1,
+        "title": "Biodiversity and Conservation",
+        "topics": [
+          "Concepts, patterns and importance of biodiversity",
+          "Loss of biodiversity: causes and extinction rates",
+          "Biodiversity conservation: in-situ and ex-situ methods",
+          "Hotspots, national parks, wildlife sanctuaries and biosphere reserves"
+        ]
+      }
+    ],
+    "accountancy": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Accounting for Partnership Firms – Fundamentals",
+        "topics": [
+          "Nature of partnership firm and partnership deed",
+          "Profit and loss appropriation account",
+          "Partners' capital accounts: fixed and fluctuating",
+          "Interest on capital, interest on drawings and past adjustments",
+          "Guarantee of profit to a partner"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Reconstitution of a Partnership Firm – Admission",
+        "topics": [
+          "Modes of reconstitution and change in profit sharing ratio",
+          "Valuation and accounting treatment of goodwill",
+          "Revaluation of assets and reassessment of liabilities",
+          "Adjustment of capital and calculation of new profit sharing ratio"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "– Retirement/Death",
+        "topics": [
+          "Calculation of new profit sharing ratio and gaining ratio",
+          "Treatment of goodwill and revaluation of assets on retirement/death",
+          "Settlement of amount due to retiring partner / legal representatives",
+          "Preparation of deceased partner's capital account and executor's account"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Dissolution of Partnership Firm",
+        "topics": [
+          "Meaning and modes of dissolution of partnership firm",
+          "Settlement of accounts and realisation account",
+          "Accounting treatment of unrecorded assets and liabilities",
+          "Preparation of realisation, partner's loan, capital and bank accounts"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 2,
+        "title": "Accounting for Share Capital",
+        "topics": [
+          "Features and types of companies and nature of share capital",
+          "Accounting for issue of shares at par, premium and calls in arrears",
+          "Forfeiture of shares and reissue of forfeited shares",
+          "Disclosure of share capital in company balance sheet"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 2,
+        "title": "Issue and Redemption of Debentures",
+        "topics": [
+          "Meaning, types and issue of debentures at par, premium and discount",
+          "Issue of debentures as collateral security and for consideration other than cash",
+          "Accounting for redemption of debentures: lump sum and draw of lots",
+          "Debenture Redemption Reserve (DRR) and investment requirements"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 2,
+        "title": "Financial Statements of a Company",
+        "topics": [
+          "Meaning, nature and objectives of financial statements",
+          "Statement of profit and loss as per Schedule III",
+          "Balance sheet format and presentation as per Companies Act",
+          "Significance and limitations of financial statements"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 2,
+        "title": "Analysis of Financial Statements",
+        "topics": [
+          "Meaning, significance and purpose of financial analysis",
+          "Tools of financial analysis: comparative and common size statements",
+          "Limitations of financial statement analysis"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 2,
+        "title": "Accounting Ratios",
+        "topics": [
+          "Meaning, objectives, classification and advantages of ratio analysis",
+          "Liquidity ratios: current ratio and quick ratio",
+          "Solvency ratios: debt to equity, total assets to debt and interest coverage",
+          "Activity and profitability ratios: turnover ratios, gross and net profit ratios"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 2,
+        "title": "Cash Flow Statement",
+        "topics": [
+          "Meaning, objectives and benefits of cash flow statement",
+          "Classification of activities: operating, investing and financing",
+          "Calculation of cash flow from operating activities using indirect method",
+          "Preparation of comprehensive cash flow statement as per AS-3"
+        ]
+      }
+    ],
+    "business_studies": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Nature and Significance of Management",
+        "topics": [
+          "Concept, objectives and importance of management",
+          "Management as an art, science and profession",
+          "Levels of management and managerial functions",
+          "Coordination: concept, characteristics and importance"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Principles of Management",
+        "topics": [
+          "Concept, nature and significance of principles of management",
+          "Fayol's 14 principles of general management",
+          "Taylor's scientific management: principles and techniques",
+          "Comparison between Fayol and Taylor's approaches"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Business Environment",
+        "topics": [
+          "Meaning, features and importance of business environment",
+          "Dimensions of business environment: economic, social, technological, political and legal",
+          "Economic environment in India and impact of reforms (LPG)",
+          "Demonetisation: concept and features"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Planning",
+        "topics": [
+          "Concept, importance and limitations of planning",
+          "Planning process: steps involved",
+          "Types of plans: single-use and standing plans",
+          "Objectives, policies, procedures, rules and budgets"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Organising",
+        "topics": [
+          "Concept, importance and steps in the organising process",
+          "Organisation structure: functional and divisional structures",
+          "Formal and informal organisation",
+          "Delegation: elements, importance and decentralisation"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Staffing",
+        "topics": [
+          "Concept, importance and staffing as part of human resource management",
+          "Staffing process: recruitment, selection, placement and training",
+          "Sources of recruitment: internal and external",
+          "Selection process and methods of training"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Directing",
+        "topics": [
+          "Concept, importance and principles of directing",
+          "Elements of directing: supervision, motivation and leadership",
+          "Maslow's hierarchy of needs and financial/non-financial incentives",
+          "Communication: types, barriers and overcoming barriers"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Controlling",
+        "topics": [
+          "Concept, importance and limitations of controlling",
+          "Relationship between planning and controlling",
+          "Steps in the controlling process",
+          "Techniques of managerial control"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 2,
+        "title": "Financial Management",
+        "topics": [
+          "Concept, role and objectives of financial management",
+          "Financial decisions: investment, financing and dividend decisions",
+          "Financial planning: concept and importance",
+          "Capital structure: factors determining capital structure",
+          "Fixed and working capital: concepts and factors affecting requirements"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 2,
+        "title": "Financial Markets",
+        "topics": [
+          "Concept, functions and types of financial markets",
+          "Money market: concept, features and instruments",
+          "Capital market: primary market, secondary market and methods of floatation",
+          "Stock exchange: trading procedure, dematerialisation and SEBI"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 2,
+        "title": "Marketing Management",
+        "topics": [
+          "Marketing concepts, philosophies and marketing vs selling",
+          "Functions of marketing",
+          "Marketing mix: 4 Ps of marketing",
+          "Product: branding, labelling and packaging",
+          "Price, physical distribution and promotion mix"
+        ]
+      },
+      {
+        "no": 12,
+        "part": 2,
+        "title": "Consumer Protection",
+        "topics": [
+          "Concept, importance and scope of consumer protection",
+          "Consumer Protection Act 2019: rights and responsibilities of consumers",
+          "Redressal machinery and consumer dispute redressal commissions",
+          "Role of consumer organisations and NGOs"
+        ]
+      }
+    ],
+    "economics": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Introduction to Macroeconomics",
+        "topics": [
+          "Emergence of macroeconomics and context of Great Depression",
+          "Difference between microeconomics and macroeconomics",
+          "Macroeconomic aggregates and circular flow of income"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "National Income Accounting",
+        "topics": [
+          "Basic concepts: consumption goods, capital goods, final and intermediate goods",
+          "Gross vs Net, Market Price vs Factor Cost, and Domestic vs National",
+          "Methods of calculating national income: value added, expenditure and income methods",
+          "Nominal vs real GDP, GDP deflator and GDP as an indicator of welfare"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Money and Banking",
+        "topics": [
+          "Money: concept, functions and supply of money (M1, M2, M3, M4)",
+          "Money creation and credit creation by the commercial banking system",
+          "Central bank (RBI) and its functions",
+          "Monetary policy tools: repo rate, reverse repo rate, CRR, SLR and open market operations"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Determination of Income and Employment",
+        "topics": [
+          "Aggregate demand, aggregate supply and their components",
+          "Propensity to consume and save: APC, MPC, APS, MPS",
+          "Short-run equilibrium output: investment multiplier and its working",
+          "Problems of excess demand and deficient demand: inflationary and deflationary gap",
+          "Measures to correct excess and deficient demand: fiscal and monetary policies"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Government Budget and the Economy",
+        "topics": [
+          "Meaning, objectives and components of government budget",
+          "Classification of receipts: revenue receipts and capital receipts",
+          "Classification of expenditure: revenue expenditure and capital expenditure",
+          "Budgetary deficits: revenue deficit, fiscal deficit and primary deficit",
+          "Fiscal policy and economic stabilisation"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Open Economy Macroeconomics",
+        "topics": [
+          "Balance of payments: current account, capital account and official reserve transactions",
+          "Balance of payments surplus, deficit and equilibrium",
+          "Foreign exchange rate: fixed, flexible and managed floating systems",
+          "Determination of exchange rate in foreign exchange market"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Bricks, Beads and Bones",
+        "topics": [
+          "The Harappan civilisation: subsistence strategies and agricultural technologies",
+          "Urban planning: Mohenjodaro, drainage system and domestic architecture",
+          "Social differences, craft production and procuring materials",
+          "Ancient authority and the end of the civilisation"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Kings, Farmers and Towns",
+        "topics": [
+          "Early states and the sixteen Mahajanapadas",
+          "The Mauryan Empire: administration, Asoka's Dhamma and sources",
+          "New notions of kingship in South India and divine kings",
+          "Agrarian economy, trade networks, coins and inscriptions"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Kinship, Caste and Class",
+        "topics": [
+          "The critical edition of the Mahabharata",
+          "Kinship, marriage rules and the gotra of women",
+          "Social differences within and beyond the framework of caste",
+          "Beyond birth: access to property and gendered access",
+          "Explaining social differences: a social contract"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Thinkers, Beliefs and Buildings",
+        "topics": [
+          "A glimpse of Sanchi and the cultural backdrop of the first millennium BCE",
+          "Beyond worldly pleasures: the message of Mahavira and Jainism",
+          "The Buddha and the quest for enlightenment: teachings and followers",
+          "Stupas: why and how they were built, Amaravati vs Sanchi",
+          "New religious traditions: Mahayana Buddhism, Puranic Hinduism and temple building"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 2,
+        "title": "Through the Eyes of Travellers",
+        "topics": [
+          "Al-Biruni and the Kitab-ul-Hind: overcoming caste and language barriers",
+          "Ibn Battuta's Rihla: postal system, cities and Indian society",
+          "Francois Bernier: comparing Mughal India with contemporary Europe",
+          "Women, slaves and artisans in travellers' accounts"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 2,
+        "title": "Bhakti-Sufi Traditions",
+        "topics": [
+          "A mosaic of religious beliefs: integrating cults and bhakti poetry",
+          "The Alvars and Nayanars of Tamil Nadu",
+          "The Virashaiva tradition in Karnataka (Basavanna)",
+          "The growth of Sufism: khanqahs, silsilas and Chishti devotionalism",
+          "Kabir, Guru Nanak and Mirabai: poems and popular devotion"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 2,
+        "title": "An Imperial Capital: Vijayanagara",
+        "topics": [
+          "Discovery of Hampi and the founding of the Vijayanagara Empire",
+          "Water resources, fortifications and city layout",
+          "The Royal Centre: Mahanavami Dibba and Lotus Mahal",
+          "The Sacred Centre: Virupaksha and Vitthala temples",
+          "Krishnadeva Raya, the amara-nayaka system and decline"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 2,
+        "title": "Peasants, Zamindars and the State",
+        "topics": [
+          "Agrarian society under the Mughals: peasants and agricultural production",
+          "The village community: headmen, panchayats and artisans",
+          "Women in agrarian society",
+          "Forest dwellers, tribes and the zamindari system",
+          "The Ain-i-Akbari of Abu'l Fazl as an agrarian source"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 2,
+        "title": "Kings and Chronicles",
+        "topics": [
+          "The Mughal court and manuscript production",
+          "The Akbar Nama and the Badshah Nama: painting and text",
+          "The ideal kingdom: sovereignty, divine light and sulh-i kul",
+          "Capitals, court etiquette, titles, gifts and imperial household",
+          "Provincial administration and Mughal diplomacy"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 3,
+        "title": "Colonialism and the Countryside",
+        "topics": [
+          "Bengal and the zamindars: Permanent Settlement and revenue auctions",
+          "The Fifth Report and colonial agrarian administration",
+          "The Hoe and the Plough: Paharias and Santhals in the Rajmahal hills",
+          "Revolt in the countryside: the Bombay Deccan riots and moneylenders"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 3,
+        "title": "Rebels and the Raj",
+        "topics": [
+          "Pattern of the 1857 revolt: mutinies, leaders and followers",
+          "Awadh in revolt: taluqdars, sepoys and annexation",
+          "What the rebels wanted: proclamations and visions of unity",
+          "Suppression of the revolt and colonial imagery"
+        ]
+      },
+      {
+        "no": 12,
+        "part": 3,
+        "title": "Mahatma Gandhi and the Nationalist Movement",
+        "topics": [
+          "A leader announces himself: Champaran, Kheda and Ahmedabad",
+          "Non-Cooperation Movement, Khilafat and popular mobilisation",
+          "Salt Satyagraha and the Civil Disobedience Movement",
+          "Round Table Conferences and the Quit India Movement",
+          "The last heroic days of Gandhi and partition"
+        ]
+      },
+      {
+        "no": 13,
+        "part": 3,
+        "title": "Understanding Partition",
+        "topics": [
+          "Memory, experiences and violence of partition",
+          "A nationalist narrative vs alternative perspectives",
+          "The communal politics of the Muslim League and Congress",
+          "Gendered experiences and oral testimonies of survivors"
+        ]
+      },
+      {
+        "no": 14,
+        "part": 3,
+        "title": "Framing the Constitution",
+        "topics": [
+          "A tumultuous time and the vision of the Constituent Assembly",
+          "The Objectives Resolution and defining rights",
+          "Debates on the rights of minorities and depressed castes",
+          "The powers of the state: Central vs State authority",
+          "The language of the nation and finalizing the Constitution"
+        ]
+      }
+    ],
+    "political_science": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "The Cold War Era",
+        "topics": [
+          "Origins of the Cold War and the Cuban Missile Crisis",
+          "The emergence of two power blocs and arenas of Cold War",
+          "Arms control treaties: START, SALT, NPT",
+          "Non-Aligned Movement (NAM) and New International Economic Order (NIEO)"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "The End of Bipolarity",
+        "topics": [
+          "The Soviet system, Gorbachev's reforms: Glasnost and Perestroika",
+          "Disintegration of the USSR and its causes",
+          "Consequences of disintegration and shock therapy",
+          "Post-communist regimes and India's relations with Russia"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "US Hegemony in World Politics",
+        "topics": [
+          "Gulf War and the beginning of the New World Order",
+          "The Clinton years and 9/11 and the Global War on Terror",
+          "Hegemony as hard, structural and soft power",
+          "Constraints on US hegemony and India's relationship with the US"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Alternative Centres of Power",
+        "topics": [
+          "The European Union: economic, political and military influence",
+          "Association of Southeast Asian Nations (ASEAN) and ASEAN Way",
+          "The rise of the Chinese economy: economic reforms and modern vision",
+          "India-China relations: peace, trade and border disputes"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Contemporary South Asia",
+        "topics": [
+          "Geopolitical significance of South Asia",
+          "Democracy in Pakistan and Bangladesh",
+          "Monarchy, democracy and transition in Nepal",
+          "Ethnic conflict and peace in Sri Lanka",
+          "India's conflicts and cooperation with neighbours: SAARC"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "International Organisations",
+        "topics": [
+          "Why international organisations are needed: role of the UN",
+          "Evolution and structure of the UN after the Cold War",
+          "Reform of UN structures, Security Council expansion and India's claim",
+          "Jurisdiction of the UN, WTO, IMF, World Bank and NGOs"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Security in the Contemporary World",
+        "topics": [
+          "What is security: traditional notions of external and internal security",
+          "Traditional security: deterrence, defense and balance of power",
+          "Non-traditional notions: human security and global security",
+          "New sources of threats: terrorism, poverty, migration and epidemics",
+          "India's security strategy"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Environment and Natural Resources",
+        "topics": [
+          "Environmental concerns in global politics: Rio Earth Summit",
+          "Common property resources and global commons",
+          "Common but differentiated responsibilities",
+          "Geopolitics of resource allocation: oil and water",
+          "Indigenous peoples and their rights"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "Globalisation",
+        "topics": [
+          "Concept, causes and multi-dimensional nature of globalisation",
+          "Political consequences of globalisation: state capacity and sovereignty",
+          "Economic consequences of globalisation: flows, benefits and distribution",
+          "Cultural consequences: homogenisation vs heterogenisation",
+          "Resistance to globalisation and India's experience"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 2,
+        "title": "Challenges of Nation Building",
+        "topics": [
+          "Three challenges of independent India",
+          "Partition: displacement, rehabilitation and communal violence",
+          "Integration of princely states: Sardar Patel, Hyderabad and Manipur",
+          "Reorganisation of states: State Reorganisation Commission"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 2,
+        "title": "Era of One-Party Dominance",
+        "topics": [
+          "Challenge of building democracy in India: first general elections",
+          "Congress dominance in the first three general elections: nature of dominance",
+          "Congress as a social and ideological coalition",
+          "Tolerance of factions and emergence of opposition parties"
+        ]
+      },
+      {
+        "no": 12,
+        "part": 2,
+        "title": "Politics of Planned Development",
+        "topics": [
+          "Ideas of development and the Planning Commission",
+          "The First Five Year Plan: focus on agriculture vs industry",
+          "The Second Five Year Plan: rapid industrialisation and Mahalanobis model",
+          "Debates over public vs private sector and agricultural distress: Green Revolution"
+        ]
+      },
+      {
+        "no": 13,
+        "part": 2,
+        "title": "India's External Relations",
+        "topics": [
+          "International context of foreign policy and Nehru's vision",
+          "Panchsheel and the Afro-Asian unity: Bandung Conference",
+          "Peace and conflict with China: 1962 war and its repercussions",
+          "Wars with Pakistan: 1965 and 1971 (Bangladesh war)",
+          "India's nuclear policy"
+        ]
+      },
+      {
+        "no": 14,
+        "part": 2,
+        "title": "Challenges to and Restoration of the Congress System",
+        "topics": [
+          "Political succession: Lal Bahadur Shastri to Indira Gandhi",
+          "Fourth general elections (1967) and the political earthquake",
+          "Split in the Congress (1969): Syndicate vs Indira Gandhi",
+          "The 1971 election and restoration of the Congress system"
+        ]
+      },
+      {
+        "no": 15,
+        "part": 2,
+        "title": "The Crisis of Democratic Order",
+        "topics": [
+          "Background to the Emergency: economic crisis and Gujarat/Bihar movements",
+          "Railway strike of 1974 and conflict with the judiciary",
+          "Declaration of Emergency (June 1975) and its consequences",
+          "Controversies regarding the Emergency and lessons learned",
+          "The 1977 Lok Sabha elections and the Janata Party government"
+        ]
+      },
+      {
+        "no": 16,
+        "part": 2,
+        "title": "Rise of Popular Movements",
+        "topics": [
+          "Nature of popular movements: party-based vs non-party movements",
+          "Chipko movement: women's participation and environmental awareness",
+          "Bharatiya Kisan Union (BKU) and farmers' agitations",
+          "Anti-arrack movement and Narmada Bachao Andolan (NBA)",
+          "Right to Information (RTI) movement and significance of social movements"
+        ]
+      },
+      {
+        "no": 17,
+        "part": 2,
+        "title": "Regional Aspirations",
+        "topics": [
+          "Region and the nation: Indian approach to diversity",
+          "Jammu and Kashmir: roots of conflict, Article 370 and politics after 1948",
+          "Punjab crisis: Anandpur Sahib resolution, Operation Blue Star and accord",
+          "The North-East: demands for autonomy, secessionist movements and peace accords",
+          "Accommodation and national integration"
+        ]
+      },
+      {
+        "no": 18,
+        "part": 2,
+        "title": "Recent Developments in Indian Politics",
+        "topics": [
+          "Context of the 1990s: decline of Congress and coalition era",
+          "Alliance politics: United Front, NDA and UPA governments",
+          "Political rise of backward classes: Mandal Commission recommendations and impact",
+          "Communalism, secularism and democracy: Ayodhya dispute and Godhra aftermath",
+          "Emergence of a new consensus in economic and foreign policy"
+        ]
+      }
+    ]
+  }
+}

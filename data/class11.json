@@ -1,0 +1,1413 @@
+{
+  "class": 11,
+  "books": {
+    "physics": "Physics Part I and II",
+    "chemistry": "Chemistry Part I and II",
+    "maths": "Mathematics",
+    "biology": "Biology",
+    "accountancy": "Accountancy Part 1 and 2 (Financial Accounting)",
+    "business_studies": "Business Studies",
+    "economics": "Indian Economic Development / Statistics for Economics",
+    "history": "Themes in World History",
+    "political_science": "Indian Constitution at Work / Political Theory"
+  },
+  "subjects": {
+    "physics": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Units and Measurements",
+        "topics": [
+          "The international system of units",
+          "Measurement of length, mass and time",
+          "Dimensions of physical quantities",
+          "Dimensional analysis and its applications"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Motion in a Straight Line",
+        "topics": [
+          "Position, path length and displacement",
+          "Average velocity and average speed",
+          "Instantaneous velocity and acceleration",
+          "Kinematic equations for uniformly accelerated motion"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Motion in a Plane",
+        "topics": [
+          "Scalars and vectors",
+          "Vector addition and resolution",
+          "Motion in a plane with constant acceleration",
+          "Projectile motion",
+          "Uniform circular motion"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Laws of Motion",
+        "topics": [
+          "Aristotle's fallacy and the law of inertia",
+          "Newton's three laws of motion",
+          "Conservation of momentum and impulse",
+          "Equilibrium of a particle and common forces",
+          "Circular motion and friction"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Work, Energy and Power",
+        "topics": [
+          "Work and kinetic energy",
+          "Work-energy theorem and potential energy",
+          "Conservation of mechanical energy",
+          "Collisions in one and two dimensions"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "System of Particles and Rotational Motion",
+        "topics": [
+          "Centre of mass and its motion",
+          "Linear momentum of a system of particles",
+          "Torque and angular momentum",
+          "Equilibrium of a rigid body and moment of inertia",
+          "Kinematics and dynamics of rotational motion"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Gravitation",
+        "topics": [
+          "Kepler's laws and universal law of gravitation",
+          "Acceleration due to gravity and its variation",
+          "Gravitational potential energy and escape speed",
+          "Earth satellites and weightlessness"
+        ]
+      },
+      {
+        "no": 1,
+        "part": 2,
+        "title": "Mechanical Properties of Solids",
+        "topics": [
+          "Stress and strain",
+          "Hooke's law and stress-strain curve",
+          "Elastic moduli and Poisson's ratio",
+          "Applications of elastic behaviour of materials"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 2,
+        "title": "Mechanical Properties of Fluids",
+        "topics": [
+          "Pressure in a fluid and Pascal's law",
+          "Streamline flow and equation of continuity",
+          "Bernoulli's principle and applications",
+          "Viscosity, Stokes' law and surface tension"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 2,
+        "title": "Thermal Properties of Matter",
+        "topics": [
+          "Temperature and heat measurement",
+          "Thermal expansion of solids, liquids and gases",
+          "Specific heat capacity and calorimetry",
+          "Change of state and heat transfer"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 2,
+        "title": "Thermodynamics",
+        "topics": [
+          "Thermal equilibrium and zeroth law",
+          "First law of thermodynamics and internal energy",
+          "Thermodynamic state variables and processes",
+          "Heat engines, refrigerators and second law"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 2,
+        "title": "Kinetic Theory",
+        "topics": [
+          "Molecular nature of matter and ideal gas behaviour",
+          "Pressure of an ideal gas and kinetic interpretation",
+          "Law of equipartition of energy and specific heats",
+          "Mean free path and molecular collisions"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 2,
+        "title": "Oscillations",
+        "topics": [
+          "Periodic and oscillatory motions",
+          "Simple harmonic motion and uniform circular motion",
+          "Velocity, acceleration and energy in SHM",
+          "Simple pendulum and spring oscillations"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 2,
+        "title": "Waves",
+        "topics": [
+          "Transverse and longitudinal waves",
+          "Displacement relation in a progressive wave",
+          "Speed of a travelling wave",
+          "Principle of superposition and standing waves",
+          "Beats and resonance"
+        ]
+      }
+    ],
+    "chemistry": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Some Basic Concepts of Chemistry",
+        "topics": [
+          "Importance of chemistry and nature of matter",
+          "Laws of chemical combinations and Dalton's atomic theory",
+          "Atomic and molecular masses and mole concept",
+          "Percentage composition and stoichiometry"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Structure of Atom",
+        "topics": [
+          "Discovery of subatomic particles and atomic models",
+          "Bohr's model of hydrogen atom and its limitations",
+          "Quantum mechanical model of atom and de Broglie relation",
+          "Electronic configuration of atoms and quantum numbers"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Classification of Elements and Periodicity",
+        "topics": [
+          "Genesis of periodic classification",
+          "Modern periodic law and long form of periodic table",
+          "Electronic configurations and types of elements",
+          "Periodic trends in properties of elements"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Chemical Bonding and Molecular Structure",
+        "topics": [
+          "Kossel-Lewis approach and ionic bond",
+          "Covalent bond, VSEPR theory and resonance",
+          "Valence bond theory and hybridization",
+          "Molecular orbital theory and hydrogen bonding"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Thermodynamics",
+        "topics": [
+          "Thermodynamic terms and system boundary",
+          "First law of thermodynamics, enthalpy and heat capacity",
+          "Hess's law and enthalpy of reactions",
+          "Entropy, Gibbs energy and spontaneity"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Equilibrium",
+        "topics": [
+          "Equilibrium in physical and chemical processes",
+          "Law of chemical equilibrium and equilibrium constant",
+          "Le Chatelier's principle and factors affecting equilibrium",
+          "Ionic equilibrium, pH scale and buffer solutions"
+        ]
+      },
+      {
+        "no": 1,
+        "part": 2,
+        "title": "Redox Reactions",
+        "topics": [
+          "Classical idea and electronic concept of redox reactions",
+          "Oxidation number and rules for assignment",
+          "Balancing of redox reactions",
+          "Redox reactions and electrode processes"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 2,
+        "title": "Organic Chemistry – Some Basic Principles and Techniques",
+        "topics": [
+          "General introduction and tetravalence of carbon",
+          "Classification and IUPAC nomenclature of organic compounds",
+          "Isomerism and electronic displacements in covalent bonds",
+          "Purification techniques and qualitative analysis"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 2,
+        "title": "Hydrocarbons",
+        "topics": [
+          "Classification of hydrocarbons",
+          "Alkanes: structure, preparation and properties",
+          "Alkenes and alkynes: preparation, properties and reactions",
+          "Aromatic hydrocarbons: benzene structure and electrophilic substitution"
+        ]
+      }
+    ],
+    "maths": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Sets",
+        "topics": [
+          "Sets and their representations",
+          "Subsets, power set and universal set",
+          "Venn diagrams and operations on sets",
+          "Practical problems on union and intersection of sets"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Relations and Functions",
+        "topics": [
+          "Cartesian product of sets",
+          "Relations and representation",
+          "Functions, domain and range",
+          "Algebra of real functions and common graphs"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Trigonometric Functions",
+        "topics": [
+          "Angles and radian measure",
+          "Trigonometric functions and their signs",
+          "Trigonometric identities and angle sum formulas",
+          "Trigonometric equations and general solutions"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Complex Numbers and Quadratic Equations",
+        "topics": [
+          "Complex numbers and algebra of complex numbers",
+          "Modulus and conjugate of a complex number",
+          "Argand plane and polar representation",
+          "Quadratic equations in the complex number system"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Linear Inequalities",
+        "topics": [
+          "Inequalities and algebraic solutions in one variable",
+          "Graphical solution of linear inequalities in two variables",
+          "Solution of system of linear inequalities graphically"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Permutations and Combinations",
+        "topics": [
+          "Fundamental principle of counting",
+          "Permutations and factorial notation",
+          "Permutations when objects are distinct or not all distinct",
+          "Combinations and applications"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Binomial Theorem",
+        "topics": [
+          "Binomial theorem for positive integral indices",
+          "General and middle terms in binomial expansion",
+          "Applications of binomial theorem"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Sequences and Series",
+        "topics": [
+          "Sequences, series and progressions",
+          "Arithmetic progression and arithmetic mean",
+          "Geometric progression and geometric mean",
+          "Sum to n terms of special series"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "Straight Lines",
+        "topics": [
+          "Slope of a line and angle between two lines",
+          "Various forms of equations of a line",
+          "General equation of a line and normal form",
+          "Distance of a point from a line"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "Conic Sections",
+        "topics": [
+          "Sections of a cone and circle",
+          "Parabola: standard equations and properties",
+          "Ellipse: standard equations and properties",
+          "Hyperbola: standard equations and properties"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 1,
+        "title": "Introduction to Three Dimensional Geometry",
+        "topics": [
+          "Coordinate axes and coordinate planes in 3D",
+          "Coordinates of a point in space",
+          "Distance formula in three dimensions",
+          "Section formula in three dimensions"
+        ]
+      },
+      {
+        "no": 12,
+        "part": 1,
+        "title": "Limits and Derivatives",
+        "topics": [
+          "Intuitive idea of limits and algebra of limits",
+          "Limits of trigonometric and algebraic functions",
+          "Derivatives as rate of change",
+          "Algebra of derivative of functions and quotient rule"
+        ]
+      },
+      {
+        "no": 13,
+        "part": 1,
+        "title": "Statistics",
+        "topics": [
+          "Measures of dispersion",
+          "Mean deviation about mean and median",
+          "Variance and standard deviation",
+          "Analysis of frequency distributions"
+        ]
+      },
+      {
+        "no": 14,
+        "part": 1,
+        "title": "Probability",
+        "topics": [
+          "Random experiments and sample spaces",
+          "Events and types of events",
+          "Axiomatic approach to probability",
+          "Addition rule of probability"
+        ]
+      }
+    ],
+    "biology": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "The Living World",
+        "topics": [
+          "What is living and characteristics of life",
+          "Diversity in the living world and nomenclature",
+          "Taxonomic categories and hierarchy",
+          "Taxonomical aids"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Biological Classification",
+        "topics": [
+          "Kingdom Monera and bacteria",
+          "Kingdom Protista and Protozoans",
+          "Kingdom Fungi and lichens",
+          "Kingdoms Plantae and Animalia, viruses and viroids"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Plant Kingdom",
+        "topics": [
+          "Algae, Bryophytes and Pteridophytes",
+          "Gymnosperms and Angiosperms",
+          "Plant life cycles and alternation of generations"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Animal Kingdom",
+        "topics": [
+          "Basis of animal classification",
+          "Non-chordate phyla characteristics",
+          "Phylum Chordata and vertebrate classes"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Morphology of Flowering Plants",
+        "topics": [
+          "Root and stem structure and modifications",
+          "Leaf structure, venation and phyllotaxy",
+          "Inflorescence, flower and fruit types",
+          "Description of important families"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Anatomy of Flowering Plants",
+        "topics": [
+          "Meristematic and permanent tissues",
+          "Tissue systems in plants",
+          "Anatomy of dicotyledonous and monocotyledonous plants",
+          "Secondary growth in dicot stems and roots"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Structural Organisation in Animals",
+        "topics": [
+          "Animal tissues: epithelial, connective, muscular and neural",
+          "Organ and organ systems",
+          "Morphology and anatomy of frog"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Cell: The Unit of Life",
+        "topics": [
+          "Cell theory and overview of cell",
+          "Prokaryotic cell structure and envelope",
+          "Eukaryotic cell organelles and endomembrane system",
+          "Nucleus, chromosomes and cytoskeleton"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "Biomolecules",
+        "topics": [
+          "Biomacromolecules and chemical constituents of living cells",
+          "Proteins, carbohydrates and lipids",
+          "Nucleic acids and structure of DNA",
+          "Enzymes: classification and mechanism of action"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "Cell Cycle and Cell Division",
+        "topics": [
+          "Cell cycle and interphase",
+          "Mitosis: phases and significance",
+          "Meiosis: stages and significance"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 1,
+        "title": "Photosynthesis in Higher Plants",
+        "topics": [
+          "Photosynthetic pigments and chloroplast structure",
+          "Light reaction and electron transport",
+          "Calvin cycle (C3 pathway) and C4 pathway",
+          "Photorespiration and factors affecting photosynthesis"
+        ]
+      },
+      {
+        "no": 12,
+        "part": 1,
+        "title": "Respiration in Plants",
+        "topics": [
+          "Cellular respiration and glycolysis",
+          "Fermentation and anaerobic respiration",
+          "Tricarboxylic acid cycle and ETS",
+          "Respiratory balance sheet and quotient"
+        ]
+      },
+      {
+        "no": 13,
+        "part": 1,
+        "title": "Plant Growth and Development",
+        "topics": [
+          "Growth characteristics and phases of growth",
+          "Differentiation, dedifferentiation and redifferentiation",
+          "Plant growth regulators and phytohormones",
+          "Photoperiodism and vernalization"
+        ]
+      },
+      {
+        "no": 14,
+        "part": 1,
+        "title": "Breathing and Exchange of Gases",
+        "topics": [
+          "Respiratory organs in animals and human respiratory system",
+          "Mechanism of breathing and respiratory volumes",
+          "Exchange and transport of gases",
+          "Regulation of respiration and respiratory disorders"
+        ]
+      },
+      {
+        "no": 15,
+        "part": 1,
+        "title": "Body Fluids and Circulation",
+        "topics": [
+          "Blood, lymph and fluid compartments",
+          "Circulatory pathways and human circulatory system",
+          "Cardiac cycle and electrocardiogram (ECG)",
+          "Double circulation and circulatory disorders"
+        ]
+      },
+      {
+        "no": 16,
+        "part": 1,
+        "title": "Excretory Products",
+        "topics": [
+          "Modes of excretion and human excretory system",
+          "Urine formation and concentration mechanism",
+          "Regulation of kidney function",
+          "Micturition and renal disorders"
+        ]
+      },
+      {
+        "no": 17,
+        "part": 1,
+        "title": "Locomotion and Movement",
+        "topics": [
+          "Types of movement and muscle structure",
+          "Mechanism of muscle contraction",
+          "Skeletal system and joints",
+          "Disorders of muscular and skeletal systems"
+        ]
+      },
+      {
+        "no": 18,
+        "part": 1,
+        "title": "Neural Control and Coordination",
+        "topics": [
+          "Neural system and neurons as structural units",
+          "Central nervous system and reflex action",
+          "Sensory reception and sensory organs"
+        ]
+      },
+      {
+        "no": 19,
+        "part": 1,
+        "title": "Chemical Coordination",
+        "topics": [
+          "Endocrine glands and hormones",
+          "Human endocrine system and hormone functions",
+          "Mechanism of hormone action"
+        ]
+      }
+    ],
+    "accountancy": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Introduction to Accounting",
+        "topics": [
+          "Meaning, objectives and scope of accounting",
+          "Basic terms in accounting",
+          "Role of accounting in business",
+          "Users of accounting information and qualitative characteristics"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Theory Base of Accounting",
+        "topics": [
+          "Accounting principles, concepts and conventions",
+          "Accounting Equation",
+          "Systems of accounting: cash and accrual basis",
+          "Accounting standards and IFRS overview"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Recording of Transactions I and II",
+        "topics": [
+          "Source documents and vouchers",
+          "Rules of debit and credit and journal entries",
+          "Ledger posting and balancing of accounts",
+          "Cash book and special purpose subsidiary books"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Bank Reconciliation Statement",
+        "topics": [
+          "Need and meaning of bank reconciliation statement",
+          "Causes of differences between cash book and pass book",
+          "Preparation of BRS with adjusted cash book",
+          "Preparation of BRS without adjusting cash book"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Trial Balance and Rectification of Errors",
+        "topics": [
+          "Meaning, objectives and preparation of trial balance",
+          "Types of errors and errors affecting trial balance",
+          "Errors not affecting trial balance",
+          "Rectification of errors and suspense account"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Depreciation, Provisions and Reserves",
+        "topics": [
+          "Meaning, causes and factors of depreciation",
+          "Straight line method and written down value method",
+          "Provisions and reserves: meaning and importance",
+          "Types of reserves and difference between provision and reserve"
+        ]
+      },
+      {
+        "no": 1,
+        "part": 2,
+        "title": "Bills of Exchange",
+        "topics": [
+          "Meaning and features of bill of exchange and promissory note",
+          "Parties to a bill of exchange",
+          "Accounting treatment of bills of exchange",
+          "Dishonour and renewal of bills of exchange"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 2,
+        "title": "Financial Statements I and II",
+        "topics": [
+          "Stakeholders and purpose of financial statements",
+          "Trading and Profit and Loss account",
+          "Balance Sheet and marshalling of assets and liabilities",
+          "Adjustments in preparation of financial statements"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 2,
+        "title": "Accounting for Not-for-Profit Organisations",
+        "topics": [
+          "Meaning and characteristics of NPOs",
+          "Receipts and Payments account",
+          "Income and Expenditure account",
+          "Balance Sheet of not-for-profit organisations"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 2,
+        "title": "Computers in Accounting",
+        "topics": [
+          "Role of computers in accounting",
+          "Electronic spreadsheet basics and applications",
+          "Comparison between manual and computerized accounting",
+          "Accounting information system and database management"
+        ]
+      }
+    ],
+    "business_studies": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Business, Trade and Commerce",
+        "topics": [
+          "Concept, nature and purpose of business",
+          "Classification of business activities: industry and commerce",
+          "Business risk: nature, causes and management",
+          "Historical development of commerce and trade in India"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Forms of Business Organisation",
+        "topics": [
+          "Sole proprietorship and joint Hindu family business",
+          "Partnership: features, types and partnership deed",
+          "Cooperative societies: features and types",
+          "Joint stock company: features, types and comparison"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Private, Public and Global Enterprises",
+        "topics": [
+          "Role of private and public sector in Indian economy",
+          "Forms of public sector enterprises",
+          "Global enterprises and multinational corporations",
+          "Joint ventures and public private partnerships (PPP)"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Business Services",
+        "topics": [
+          "Nature and types of business services",
+          "Banking: types of banks and banking services",
+          "Insurance: principles and types of insurance",
+          "Communication, warehousing and transportation services"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Emerging Modes of Business",
+        "topics": [
+          "e-Business: scope, benefits and limitations",
+          "Online transactions and payment mechanisms",
+          "Security and safety of e-business transactions",
+          "Business Process Outsourcing (BPO) and knowledge services"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Social Responsibilities of Business and Business Ethics",
+        "topics": [
+          "Concept of social responsibility and case for social responsibility",
+          "Responsibility towards different interest groups",
+          "Business and environmental protection",
+          "Business ethics: concept, elements and significance"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Formation of a Company",
+        "topics": [
+          "Promotion of a company and functions of a promoter",
+          "Incorporation of a company and Certificate of Incorporation",
+          "Capital subscription and prospectus",
+          "Memorandum of Association and Articles of Association"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Sources of Business Finance",
+        "topics": [
+          "Concept and classification of sources of funds",
+          "Retained earnings, trade credit and commercial paper",
+          "Equity shares, preference shares and debentures",
+          "Loans from commercial banks and financial institutions"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "Small Business",
+        "topics": [
+          "Meaning, definition and role of small business in India",
+          "Government assistance and institutional support to small business",
+          "Problems faced by small business enterprises",
+          "Rural industrialization and entrepreneurship development"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "Internal Trade",
+        "topics": [
+          "Meaning and types of internal trade",
+          "Wholesale trade: services of wholesalers",
+          "Retail trade: types of retail trade and large-scale retailers",
+          "GST (Goods and Services Tax) and trade documents"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 1,
+        "title": "International Business",
+        "topics": [
+          "Meaning, nature and scope of international business",
+          "Export-import procedures and key documentation",
+          "Foreign trade promotion and institutions",
+          "World Trade Organisation (WTO): objectives and functions"
+        ]
+      }
+    ],
+    "economics": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Indian Economy on the Eve of Independence",
+        "topics": [
+          "Low level of economic development under colonial rule",
+          "Agricultural sector on the eve of independence",
+          "Industrial sector and foreign trade",
+          "Demographic and occupational structure"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Indian Economy 1950–1990",
+        "topics": [
+          "Goals of five-year plans in India",
+          "Agricultural policies: land reforms and green revolution",
+          "Industrial development and Industrial Policy Resolution 1956",
+          "Foreign trade policy and import substitution"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Liberalisation, Privatisation and Globalisation",
+        "topics": [
+          "Background of economic reforms in 1991",
+          "Liberalisation: financial, trade and industrial reforms",
+          "Privatisation and disinvestment in public sector",
+          "Globalisation and an appraisal of LPG policies"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Poverty",
+        "topics": [
+          "Concept of poverty and poverty line estimation",
+          "Causes of poverty in India",
+          "Government policies and poverty alleviation programmes",
+          "Critical evaluation of anti-poverty strategies"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Human Capital Formation",
+        "topics": [
+          "Concept and sources of human capital formation",
+          "Human capital and economic growth",
+          "Education sector in India and government initiatives",
+          "Health and skill development"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Rural Development",
+        "topics": [
+          "Key issues in rural development",
+          "Rural credit and banking system",
+          "Agricultural marketing and agricultural diversification",
+          "Sustainable development and organic farming"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Employment",
+        "topics": [
+          "Basic concepts: workers, labour force and workforce",
+          "Participation of people in employment",
+          "Self-employed and hired workers",
+          "Informalisation of Indian workforce and unemployment types"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Infrastructure",
+        "topics": [
+          "Meaning and relevance of infrastructure",
+          "State of infrastructure in India",
+          "Energy: sources and challenges",
+          "Health infrastructure in India"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "Environment and Sustainable Development",
+        "topics": [
+          "Functions and role of environment",
+          "State of India's environment and carrying capacity",
+          "Sustainable development: meaning and strategies",
+          "Renewable energy and conservation practices"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "Comparative Development Experiences",
+        "topics": [
+          "Development strategies: India, Pakistan and China",
+          "Demographic indicators and comparison",
+          "Sectoral share in output and employment",
+          "Human development indicators"
+        ]
+      },
+      {
+        "no": 1,
+        "part": 2,
+        "title": "Introduction (Statistics)",
+        "topics": [
+          "What is economics and meaning of statistics",
+          "Scope and importance of statistics in economics",
+          "Functions and limitations of statistics"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 2,
+        "title": "Collection of Data",
+        "topics": [
+          "Sources of data: primary and secondary",
+          "Methods of collecting primary data",
+          "Census and sample surveys",
+          "Sampling methods and errors"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 2,
+        "title": "Organisation of Data",
+        "topics": [
+          "Raw data and classification of data",
+          "Variables: discrete and continuous",
+          "Frequency distributions and tally marks",
+          "Bivariate frequency distributions"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 2,
+        "title": "Presentation of Data",
+        "topics": [
+          "Textual and tabular presentation of data",
+          "Parts of a table and types of tables",
+          "Diagrammatic presentation: bar diagrams and pie charts",
+          "Graphic presentation: histograms, frequency polygons and ogives"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 2,
+        "title": "Measures of Central Tendency",
+        "topics": [
+          "Arithmetic mean: simple and weighted",
+          "Median and positional averages",
+          "Mode and relative merits of averages",
+          "Geometric mean and harmonic mean overview"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 2,
+        "title": "Correlation",
+        "topics": [
+          "Meaning and types of correlation",
+          "Scatter diagrams",
+          "Karl Pearson's coefficient of correlation",
+          "Spearman's rank correlation"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 2,
+        "title": "Index Numbers",
+        "topics": [
+          "Meaning and features of index numbers",
+          "Types of index numbers and price relatives",
+          "Methods of constructing index numbers",
+          "Consumer price index and wholesale price index"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 2,
+        "title": "Introduction to Microeconomics",
+        "topics": [
+          "Demand",
+          "Supply",
+          "Elasticity"
+        ]
+      }
+    ],
+    "history": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Early Societies",
+        "topics": [
+          "From the Beginning of Time",
+          "Early humans and hunter-gatherer societies",
+          "Making of stone tools and modes of communication",
+          "Origins of settlement and agriculture"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Writing and City Life",
+        "topics": [
+          "Mesopotamia and its geography",
+          "Urbanisation and the growth of cities",
+          "Development of writing and scripts",
+          "Life in Mesopotamian cities and trade"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "An Empire Across Three Continents",
+        "topics": [
+          "The Roman Empire: political structure and provinces",
+          "Social hierarchies and gender in Rome",
+          "Economic expansion and slavery in Roman world",
+          "Late antiquity and the transformation of empire"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "The Central Islamic Lands",
+        "topics": [
+          "Rise of Islam and the Caliphates",
+          "The Crusades and their socio-economic impact",
+          "Economy, agriculture and urban trade in Islamic lands",
+          "Learning, culture and Islamic architecture"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Nomadic Empires",
+        "topics": [
+          "The Mongols and nomadic pastoralism",
+          "Genghis Khan: rise to power and military organisation",
+          "Yasa code of law and administrative institutions",
+          "Legacy of the Mongol Empire"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "The Three Orders",
+        "topics": [
+          "Feudal society: clergy, nobility and peasantry",
+          "The manor system, castles and knights",
+          "The role of the Roman Catholic Church",
+          "Crisis of the fourteenth century and rise of nation-states"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Changing Cultural Traditions",
+        "topics": [
+          "Italian cities and the revival of classical learning",
+          "Humanism, realism in art and architecture",
+          "The print revolution and scientific revolution",
+          "Protestant Reformation and Counter-Reformation"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Confrontation of Cultures",
+        "topics": [
+          "Indigenous civilisations of the Americas: Maya, Aztec and Inca",
+          "European voyages of discovery and voyages of exploration",
+          "Spanish and Portuguese conquests in America",
+          "Columbian exchange and transatlantic consequences"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "The Industrial Revolution",
+        "topics": [
+          "Britain as the cradle of industrialisation",
+          "Inventions in cotton textiles and steam power",
+          "Railways, canal networks and industrial finance",
+          "Working class life, women and children in factories"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "Displacing Indigenous Peoples",
+        "topics": [
+          "European settlements in North America and Australia",
+          "Treaties, displacement and loss of native lands",
+          "Gold rush and expansion of frontiers",
+          "Indigenous resistance, rights and apologies"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 1,
+        "title": "Paths to Modernisation",
+        "topics": [
+          "Japan: Meiji restoration and rapid industrialisation",
+          "China: collapse of Qing dynasty, warlords and revolution",
+          "The Communist Party of China and Mao Zedong",
+          "Comparison of Chinese and Japanese paths to modernisation"
+        ]
+      }
+    ],
+    "political_science": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Constitution: Why and How?",
+        "topics": [
+          "Need for a constitution and functions of a constitution",
+          "Constituent Assembly and making of Indian Constitution",
+          "Inheritance of the nationalist movement",
+          "Institutional arrangements and borrowed provisions"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Rights in the Indian Constitution",
+        "topics": [
+          "Importance of rights and Bill of Rights",
+          "Fundamental Rights guaranteed by Indian Constitution",
+          "Directive Principles of State Policy",
+          "Relationship between Fundamental Rights and Directive Principles"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Election and Representation",
+        "topics": [
+          "Elections and democracy: direct and indirect",
+          "Election system in India: First-Past-The-Post system",
+          "Proportional representation and reservation of constituencies",
+          "Free and fair elections and Election Commission of India"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Executive",
+        "topics": [
+          "What is an executive and parliamentary executive in India",
+          "President of India: powers and position",
+          "Prime Minister and Council of Ministers",
+          "Permanent executive: the Civil Services"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Legislature",
+        "topics": [
+          "Why do we need a Parliament and bicameral legislature",
+          "Lok Sabha and Rajya Sabha: powers and functions",
+          "How does Parliament make laws",
+          "Parliamentary committees and control over executive"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Judiciary",
+        "topics": [
+          "Why do we need an independent judiciary",
+          "Structure of courts in India: Supreme Court, High Courts, Subordinate Courts",
+          "Jurisdiction and powers of the Supreme Court",
+          "Judicial activism, public interest litigation (PIL) and judicial review"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Federalism",
+        "topics": [
+          "What is federalism and key features",
+          "Federalism in Indian Constitution: division of powers",
+          "Centre-State relations and demands for autonomy",
+          "Inter-state conflicts and special provisions"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Local Governments",
+        "topics": [
+          "Need and growth of local governments in India",
+          "73rd Constitutional Amendment: Panchayati Raj institutions",
+          "74th Constitutional Amendment: Urban local government",
+          "Implementation and challenges of decentralisation"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "Constitution as a Living Document",
+        "topics": [
+          "Are constitutions static or dynamic?",
+          "How to amend the Constitution: Article 368",
+          "Amendments made so far and basic structure doctrine",
+          "Role of judiciary in constitutional evolution"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "The Philosophy of the Constitution",
+        "topics": [
+          "What is meant by the philosophy of the constitution",
+          "Political philosophy underlying the Indian Constitution",
+          "Procedural achievements and core moral values",
+          "Limitations and critical assessment"
+        ]
+      },
+      {
+        "no": 1,
+        "part": 2,
+        "title": "Political Theory: Introduction",
+        "topics": [
+          "What is politics and why study political theory",
+          "Putting political theory into practice",
+          "Relevance of political theory in daily life"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 2,
+        "title": "Freedom",
+        "topics": [
+          "Ideal of freedom and what is liberty",
+          "Negative and positive liberty concepts",
+          "Harm principle and constraints on freedom",
+          "Freedom of expression and its limits"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 2,
+        "title": "Equality",
+        "topics": [
+          "Why does equality matter and dimensions of equality",
+          "Political, social and economic equality",
+          "Liberalism and socialism on equality",
+          "Affirmative action and promoting equality"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 2,
+        "title": "Social Justice",
+        "topics": [
+          "What is justice: equal treatment and proportionate justice",
+          "John Rawls' theory of justice and veil of ignorance",
+          "Distribution of resources and social justice in India",
+          "Affirmative policies for disadvantaged groups"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 2,
+        "title": "Rights",
+        "topics": [
+          "What are rights and where do rights come from",
+          "Legal rights, human rights and moral claims",
+          "Types of rights: civil, political and socio-economic",
+          "Rights and responsibilities"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 2,
+        "title": "Citizenship",
+        "topics": [
+          "Meaning of citizenship and full and equal membership",
+          "Equal rights and democratic citizenship",
+          "Citizen and nation: legal and social dimensions",
+          "Universal citizenship and global citizenship"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 2,
+        "title": "Nationalism",
+        "topics": [
+          "Nations and nationalism: definitions and concepts",
+          "Shared beliefs, history, territory and political ideals",
+          "National self-determination and sovereign states",
+          "Nationalism and pluralism"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 2,
+        "title": "Secularism",
+        "topics": [
+          "What is secularism: inter-religious and intra-religious domination",
+          "Secular state: Western model vs Indian model",
+          "Indian model of secularism: principled distance",
+          "Criticisms of Indian secularism and responses"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 2,
+        "title": "Peace",
+        "topics": [
+          "What is peace and types of violence",
+          "Can violence ever promote peace?",
+          "Peace and the state: militarism and peace movements",
+          "Contemporary challenges to peace"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 2,
+        "title": "Development",
+        "topics": [
+          "Concepts and traditional models of development",
+          "Criticisms of development models: social, economic and environmental costs",
+          "Alternative conceptions of development: human development",
+          "Democratic participation and sustainable development"
+        ]
+      }
+    ]
+  }
+}

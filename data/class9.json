@@ -1,0 +1,769 @@
+{
+  "class": 9,
+  "books": {
+    "science": "Science",
+    "maths": "Mathematics",
+    "social_science": "India and the Contemporary World I / Contemporary India I / Democratic Politics I / Economics",
+    "english": "Beehive (+ Moments)",
+    "hindi": "Kshitij (+ Kritika)"
+  },
+  "subjects": {
+    "science": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Matter in Our Surroundings",
+        "topics": [
+          "Physical nature of matter and particulate nature",
+          "Characteristics of particles of matter: space, attraction, and motion",
+          "States of matter: solid, liquid, and gas",
+          "Compressibility and density across three states of matter",
+          "Effect of temperature change: melting point and latent heat of fusion",
+          "Boiling, latent heat of vaporization, and sublimation",
+          "Effect of change of pressure and liquefaction of gases",
+          "Interconversion of the three states of matter",
+          "Evaporation and cooling effect in daily life",
+          "Factors affecting evaporation: surface area, temperature, humidity, wind",
+          "Why we wear cotton clothes in summer and ice water droplets mystery",
+          "Matter in Our Surroundings: Revision and conceptual challenge"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Is Matter Around Us Pure?",
+        "topics": [
+          "What is a mixture: homogeneous and heterogeneous mixtures",
+          "What is a solution: solvent, solute, and properties of solutions",
+          "Concentration of a solution: mass percentage and volume percentage",
+          "Saturated and unsaturated solutions and solubility",
+          "Suspensions: properties and particle behaviour",
+          "Colloidal solutions and the Tyndall effect",
+          "Types of colloids: dispersed phase and dispersion medium",
+          "Separation of mixtures: evaporation, centrifugation, and separating funnel",
+          "Separation by sublimation, chromatography, and distillation",
+          "Fractional distillation and obtaining gases from air",
+          "Physical and chemical changes: definitions and everyday examples",
+          "Pure substances: elements, compounds, and revision challenge"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Atoms and Molecules",
+        "topics": [
+          "Laws of chemical combination",
+          "Dalton's atomic theory and postulates",
+          "What is an atom, atomic size, and symbols of elements",
+          "Atomic mass and atomic mass unit (u)",
+          "How do atoms exist: molecules of elements and molecules of compounds",
+          "What is an ion: cations, anions, and polyatomic ions",
+          "Valency and rules for writing chemical formulae",
+          "Writing chemical formulae of simple binary compounds",
+          "Formulae of ionic compounds with polyatomic ions",
+          "Molecular mass and calculation of formula unit mass",
+          "Numerical practice: molecular mass and chemical formula",
+          "Atoms and Molecules: Comprehensive revision and board-level challenge"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Structure of the Atom",
+        "topics": [
+          "Charged particles in matter: discovery of electrons and canal rays (protons)",
+          "Thomson's model of an atom: plum pudding model and its limitations",
+          "Rutherford's alpha-particle scattering experiment",
+          "Rutherford's nuclear model of the atom and drawbacks",
+          "Bohr's model of the atom: discrete orbits and energy levels",
+          "Discovery of neutrons and atomic constituents summary",
+          "Distribution of electrons in shells: Bohr-Bury scheme rules",
+          "Writing electronic configurations for the first 20 elements",
+          "Valence electrons and valency determination of elements",
+          "Atomic number (Z) and Mass number (A) with atomic notation",
+          "Isotopes: definition, applications in medicine and fuel, and average atomic mass",
+          "Isobars and Structure of the Atom: Revision and conceptual challenge"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "The Fundamental Unit of Life",
+        "topics": [
+          "What are living organisms made up of: discovery of cell by Hooke and Leeuwenhoek",
+          "Compound microscope structure and preparing onion peel slide",
+          "Cell theory: Schleiden, Schwann, and Virchow",
+          "Structure of a cell: plasma membrane and selective permeability",
+          "Diffusion and osmosis: hypotonic, isotonic, and hypertonic solutions",
+          "Cell wall, plasmolysis, and turgidity in plant cells",
+          "Nucleus: nuclear membrane, chromosomes, DNA, and genes",
+          "Prokaryotic vs eukaryotic cells: comparative structure",
+          "Cytoplasm and cell organelles: Endoplasmic Reticulum (RER and SER)",
+          "Golgi apparatus and lysosomes (suicide bags of the cell)",
+          "Mitochondria (powerhouse of cell), plastids, and vacuoles",
+          "The Fundamental Unit of Life: Structure comparison and revision challenge"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Tissues",
+        "topics": [
+          "Are plants and animals made of same types of tissues: basic differences",
+          "Plant tissues: meristematic tissues (apical, intercalary, and lateral)",
+          "Simple permanent tissues: parenchyma, collenchyma, and sclerenchyma",
+          "Epidermis, cuticle, stomata, and protective tissues (cork)",
+          "Complex permanent tissues: xylem structure and tracheids, vessels, parenchyma",
+          "Complex permanent tissues: phloem sieve tubes, companion cells, and transport",
+          "Animal tissues: epithelial tissues (squamous, cuboidal, and columnar)",
+          "Connective tissue: blood, lymph, and fluid matrix",
+          "Connective tissue: bone, cartilage, ligaments, and tendons",
+          "Areolar and adipose connective tissues: storage and support",
+          "Muscular tissues: striated, smooth, and cardiac muscles",
+          "Nervous tissue: neuron structure, nerve impulse, and revision challenge"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Motion",
+        "topics": [
+          "Describing motion: distance, displacement, speed, and velocity",
+          "Uniform and non-uniform motion along a straight line",
+          "Rate of change of velocity: acceleration and retardation",
+          "Graphical representation of motion: distance-time graphs",
+          "Velocity-time graphs for uniform and non-uniform accelerated motion",
+          "Derivation of first equation of motion by graphical method (v = u + at)",
+          "Derivation of second equation of motion (s = ut + 1/2 at²)",
+          "Derivation of third equation of motion (v² - u² = 2as)",
+          "Numerical problem solving using equations of motion",
+          "Free fall under gravity and vertical motion equations",
+          "Uniform circular motion: centripetal acceleration and speed formula",
+          "Motion: Comprehensive graphical and numerical revision challenge"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Force and Laws of Motion",
+        "topics": [
+          "Balanced and unbalanced forces: net resultant force and motion",
+          "First law of motion and inertia",
+          "Inertia and mass: quantitative relation and daily life examples",
+          "Momentum: definition, formula, SI unit, and directional nature",
+          "Second law of motion: mathematical formulation and F = ma derivation",
+          "Applications of second law: cricket fielder catching, high jump cushions",
+          "Numerical problem solving on force, mass, and acceleration",
+          "Third law of motion: action and reaction forces on different bodies",
+          "Everyday examples of third law: walking, swimming, firing of bullet, and recoil",
+          "Law of conservation of momentum: derivation from third law",
+          "Numerical problems on conservation of momentum and recoil velocity",
+          "Force and Laws of Motion: Comprehensive revision and conceptual challenge"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "Gravitation",
+        "topics": [
+          "Universal law of gravitation: statement and mathematical formulation",
+          "Universal gravitational constant (G) and importance of the universal law",
+          "Free fall concept and acceleration due to gravity (g)",
+          "Calculation of value of g on Earth's surface and variation with height and depth",
+          "Equations of motion for objects under gravitational acceleration",
+          "Numerical problem solving on vertical motion and gravitational acceleration",
+          "Difference between mass and weight: definitions, units, and measurement",
+          "Weight of an object on the Moon (1/6th of Earth's weight)",
+          "Thrust and pressure in solids: definition, formula, and daily applications",
+          "Pressure in fluids and buoyancy: buoyant force and factors affecting it",
+          "Archimedes' principle and why objects float or sink",
+          "Relative density: definition, applications, and revision challenge"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "Work and Energy",
+        "topics": [
+          "Scientific conception of work: conditions for work to be done",
+          "Work done by a constant force: positive, negative, and zero work",
+          "Units of work and numerical calculation of work done",
+          "Concept of energy and various forms of energy in nature",
+          "Kinetic energy: concept, derivation of Ek = 1/2 mv², and factors",
+          "Potential energy: concept and elastic potential energy",
+          "Potential energy of an object at a height: derivation of Ep = mgh",
+          "Law of conservation of energy: transformation between forms",
+          "Energy conservation in a freely falling body: proof of constant total energy",
+          "Rate of doing work: Power, its definition, formula, and SI unit (Watt)",
+          "Commercial unit of electrical energy: kilowatt-hour (kWh) and unit bills",
+          "Work and Energy: Comprehensive numerical practice and revision challenge"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 1,
+        "title": "Sound",
+        "topics": [
+          "Production of sound by vibrating objects and vibrating tuning fork",
+          "Propagation of sound through a medium: compressions and rarefactions",
+          "Sound waves as longitudinal waves and mechanical wave nature",
+          "Sound needs a material medium to travel: bell jar experiment",
+          "Characteristics of sound waves: wavelength, frequency, and time period",
+          "Amplitude, pitch, loudness, and quality (timbre) of sound",
+          "Speed of sound: relation v = νλ and variation in solids, liquids, and gases",
+          "Reflection of sound and laws of reflection",
+          "Echo: conditions for hearing an echo and minimum distance (17.2 m)",
+          "Reverberation: concept, practical problems, and acoustic control in halls",
+          "Applications of ultrasound: SONAR, medical echocardiography, and flaw detection",
+          "Structure of the human ear and sound revision challenge"
+        ]
+      },
+      {
+        "no": 12,
+        "part": 1,
+        "title": "Improvement in Food Resources",
+        "topics": [
+          "Need for sustainable agriculture and food security in India",
+          "Crop variety improvement: hybridization and genetically modified crops",
+          "Factors for crop variety improvement: yield, resistance, and maturity duration",
+          "Crop production management: macro-nutrients and micro-nutrients",
+          "Manures: compost, vermi-compost, and green manure",
+          "Fertilizers: benefits, environmental hazards, and organic farming",
+          "Irrigation systems: wells, canals, river lift systems, and tanks",
+          "Cropping patterns: mixed cropping, inter-cropping, and crop rotation",
+          "Crop protection management: weeds, insect pests, diseases, and storage of grains",
+          "Animal husbandry: cattle farming, breeds, and milk production",
+          "Poultry farming: layers, broilers, and management practices",
+          "Fish production (marine, inland, and composite) and beekeeping (apiculture)"
+        ]
+      }
+    ],
+    "maths": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "Number Systems",
+        "topics": [
+          "Irrational numbers and real numbers on number line",
+          "Decimal expansions of real numbers",
+          "Representing real numbers on the number line",
+          "Operations on real numbers and laws of exponents"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Polynomials",
+        "topics": [
+          "Polynomials in one variable and degrees",
+          "Zeroes of a polynomial",
+          "Factor theorem and remainder theorem",
+          "Factorisation of polynomials",
+          "Algebraic identities"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Coordinate Geometry",
+        "topics": [
+          "Cartesian coordinate system and axes",
+          "Plotting points in the Cartesian plane",
+          "Quadrants and coordinates of a point"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Linear Equations in Two Variables",
+        "topics": [
+          "Standard form of linear equations in two variables",
+          "Solution of a linear equation",
+          "Graph of a linear equation in two variables"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Introduction to Euclid's Geometry",
+        "topics": [
+          "Euclid's definitions, axioms and postulates",
+          "Equivalent versions of Euclid's fifth postulate",
+          "Deductive reasoning in geometry"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "Lines and Angles",
+        "topics": [
+          "Basic terms, definitions and intersecting lines",
+          "Pairs of angles (adjacent, linear pair, vertically opposite)",
+          "Parallel lines and transversal angles",
+          "Angle sum property of a triangle"
+        ]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Triangles",
+        "topics": [
+          "Congruence of triangles and criteria (SAS, ASA, AAS)",
+          "Properties of isosceles triangles",
+          "SSS and RHS congruence criteria",
+          "Inequalities in a triangle"
+        ]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Quadrilaterals",
+        "topics": [
+          "Angle sum property of a quadrilateral",
+          "Types and properties of parallelograms",
+          "Conditions for a quadrilateral to be a parallelogram",
+          "The Mid-point theorem"
+        ]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "Circles",
+        "topics": [
+          "Basic terms: radius, chord, arc, and segment",
+          "Angle subtended by a chord at the centre",
+          "Perpendicular from the centre to a chord",
+          "Equal chords and their distances from the centre",
+          "Angle subtended by an arc and cyclic quadrilaterals"
+        ]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "Heron's Formula",
+        "topics": [
+          "Area of a triangle by Heron's formula",
+          "Applications of Heron's formula in finding areas of quadrilaterals",
+          "Word problems on triangular fields"
+        ]
+      },
+      {
+        "no": 11,
+        "part": 1,
+        "title": "Surface Areas and Volumes",
+        "topics": [
+          "Surface area of right circular cones",
+          "Surface area of spheres and hemispheres",
+          "Volume of right circular cones",
+          "Volume of spheres and hemispheres"
+        ]
+      },
+      {
+        "no": 12,
+        "part": 1,
+        "title": "Statistics",
+        "topics": [
+          "Collection and presentation of data",
+          "Bar graphs and histograms of uniform and varying widths",
+          "Frequency polygons",
+          "Measures of central tendency (mean, median, mode)"
+        ]
+      }
+    ],
+    "social_science": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "The French Revolution",
+        "topics": [
+          "French society during the late eighteenth century",
+          "The outbreak of the French Revolution",
+          "France abolishes monarchy and becomes a republic",
+          "Did women have a revolution? and abolition of slavery",
+          "The revolution and everyday life"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "Socialism in Europe and the Russian Revolution",
+        "topics": [
+          "The age of social change: liberals, radicals and conservatives",
+          "The Russian Empire in 1914 and the February Revolution",
+          "The October Revolution of 1917",
+          "What changed after October? Civil war and socialism",
+          "Stalinism and collectivisation"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "Nazism and the Rise of Hitler",
+        "topics": [
+          "Birth of the Weimar Republic",
+          "Hitler's rise to power and destruction of democracy",
+          "The Nazi worldview and racial utopia",
+          "Youth and mothers in Nazi Germany",
+          "Propaganda, the Holocaust and Crimes against Humanity"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "Forest Society and Colonialism",
+        "topics": [
+          "Deforestation under British rule and commercial forestry",
+          "Scientific forestry and rebellion in the forest (Bastar)",
+          "Forest transformations in Java"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "Pastoralists in the Modern World",
+        "topics": [
+          "Pastoral nomads and their movements in India",
+          "Colonial rule and pastoral life in India",
+          "Pastoralism in Africa: the Maasai case study"
+        ]
+      },
+      {
+        "no": 1,
+        "part": 2,
+        "title": "India — Size and Location",
+        "topics": [
+          "Location of India on the globe",
+          "Size of India and Standard Meridian",
+          "India and the world: maritime trade routes",
+          "India's neighbouring countries"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 2,
+        "title": "Physical Features of India",
+        "topics": [
+          "Major physiographic divisions and tectonic plate theory",
+          "The Himalayan Mountains",
+          "The Northern Plains",
+          "The Peninsular Plateau and Indian Desert",
+          "Coastal Plains and Islands"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 2,
+        "title": "Drainage",
+        "topics": [
+          "Major drainage systems in India (Himalayan vs Peninsular rivers)",
+          "The Indus, Ganga and Brahmaputra river systems",
+          "Peninsular rivers: Narmada, Tapi, Godavari, Mahanadi, Krishna, and Kaveri",
+          "Lakes and the role of rivers in the economy",
+          "River pollution and conservation plans"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 2,
+        "title": "Climate",
+        "topics": [
+          "Climatic controls and factors affecting India's climate",
+          "The Indian Monsoon: mechanism and onset",
+          "The seasons: cold weather, hot weather, advancing and retreating monsoons",
+          "Monsoon as a unifying bond in India"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 2,
+        "title": "Natural Vegetation and Wildlife",
+        "topics": [
+          "Factors affecting flora and fauna: relief and climate",
+          "Types of vegetation: tropical evergreen, deciduous, thorn, montane, and mangrove",
+          "Wildlife diversity in India",
+          "Conservation of forests and wildlife (Biosphere reserves and national parks)"
+        ]
+      },
+      {
+        "no": 6,
+        "part": 2,
+        "title": "Population",
+        "topics": [
+          "Population size and distribution (Census of India)",
+          "Population growth and processes of change (births, deaths, migration)",
+          "Age composition and sex ratio",
+          "Literacy rates, occupational structure and health",
+          "National Population Policy"
+        ]
+      },
+      {
+        "no": 1,
+        "part": 3,
+        "title": "What is Democracy? Why Democracy?",
+        "topics": [
+          "What is democracy? Basic definition and features",
+          "Major decisions by elected leaders and free and fair elections",
+          "One person, one vote, one value and rule of law",
+          "Arguments against and for democracy",
+          "Broader meanings of democracy"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 3,
+        "title": "Constitutional Design",
+        "topics": [
+          "Democratic constitution in South Africa (Apartheid to democracy)",
+          "Why do we need a constitution?",
+          "Making of the Indian Constitution and Constituent Assembly",
+          "Guiding values of the Indian Constitution and the Preamble"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 3,
+        "title": "Electoral Politics",
+        "topics": [
+          "Why elections? What makes an election democratic?",
+          "What is our system of elections? (Constituencies and reservation)",
+          "Voters' list, nomination of candidates and election campaign",
+          "Polling, counting of votes and Election Commission of India",
+          "Challenges to free and fair elections"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 3,
+        "title": "Working of Institutions",
+        "topics": [
+          "How is a major policy decision taken?",
+          "Parliament: need, two Houses, and powers",
+          "Political executive: Prime Minister, Council of Ministers, and President",
+          "The Judiciary: Supreme Court, judicial review, and PIL"
+        ]
+      },
+      {
+        "no": 5,
+        "part": 3,
+        "title": "Democratic Rights",
+        "topics": [
+          "Life without rights: Guantanamo Bay, Saudi Arabia, and Kosovo",
+          "Rights in a democracy: definition and necessity",
+          "Fundamental Rights in the Indian Constitution",
+          "Securing the Fundamental Rights and expanding scope of rights"
+        ]
+      },
+      {
+        "no": 1,
+        "part": 4,
+        "title": "The Story of Village Palampur",
+        "topics": [
+          "Overview of Palampur and organization of production (four factors)",
+          "Farming in Palampur: land is fixed, multiple cropping and modern farming",
+          "Green Revolution: HYV seeds, fertilizers and environmental impact",
+          "Labour, capital and sale of surplus farm products",
+          "Non-farm activities: dairy, small scale manufacturing, shopkeeping, and transport"
+        ]
+      },
+      {
+        "no": 2,
+        "part": 4,
+        "title": "People as Resource",
+        "topics": [
+          "Overview of human capital and economic activities by men and women",
+          "Quality of population: education and health",
+          "Unemployment: types (seasonal, disguised, educated) and consequences"
+        ]
+      },
+      {
+        "no": 3,
+        "part": 4,
+        "title": "Poverty as a Challenge",
+        "topics": [
+          "Two typical cases of poverty and poverty line estimation",
+          "Poverty trends in India and vulnerable groups",
+          "Inter-state disparities and global poverty scenario",
+          "Causes of poverty in India",
+          "Anti-poverty measures and challenges ahead"
+        ]
+      },
+      {
+        "no": 4,
+        "part": 4,
+        "title": "Food Security in India",
+        "topics": [
+          "What is food security and why is it needed?",
+          "Who are food insecure? (Hunger and famine)",
+          "Food security in India: Buffer stock and Public Distribution System (PDS)",
+          "Current status of PDS and role of cooperatives in food security"
+        ]
+      }
+    ],
+    "english": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "The Fun They Had",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "The Sound of Music",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "The Little Girl",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "A Truly Beautiful Mind",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "The Snake and the Mirror",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "My Childhood",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "Packing",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "Reach for the Top",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "The Bond of Love",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "Kathmandu",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      },
+      {
+        "no": 11,
+        "part": 1,
+        "title": "If I Were You",
+        "topics": ["Summary", "Theme", "Characters", "Vocabulary", "Language work"]
+      }
+    ],
+    "hindi": [
+      {
+        "no": 1,
+        "part": 1,
+        "title": "दो बैलों की कथा (Do Bailon Ki Katha)",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "चरित्र-चित्रण (Charitra-chitran)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 2,
+        "part": 1,
+        "title": "ल्हासा की ओर (Lhasa Ki Aur)",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "यात्रा-वृत्तांत (Yatra-vrittant)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 3,
+        "part": 1,
+        "title": "उपभोक्तावाद की संस्कृति (Upbhoktavad Ki Sanskriti)",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "विचार-सौंदर्य (Vichar-saundarya)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 4,
+        "part": 1,
+        "title": "साँवले सपनों की याद (Sanwle Sapnon Ki Yaad)",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "संस्मरण (Sansmaran)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 5,
+        "part": 1,
+        "title": "नाना साहब की पुत्री देवी मैना को भस्म कर दिया गया (Nana Saheb Ki Putri)",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "चरित्र-चित्रण (Charitra-chitran)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 6,
+        "part": 1,
+        "title": "प्रेमचंद के फटे जूते (Premchand Ke Phate Joote)",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "व्यंग्य-सौंदर्य (Vyangya-saundarya)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 7,
+        "part": 1,
+        "title": "मेरे बचपन के दिन (Mere Bachpan Ke Din)",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "संस्मरण (Sansmaran)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 8,
+        "part": 1,
+        "title": "एक कुत्ता और एक मैना (Ek Kutta Aur Ek Maina)",
+        "topics": ["सार (Saar)", "मुख्य भाव (Mukhya bhaav)", "निबंध-सार (Nibandh-saar)", "शब्दार्थ (Shabdarth)", "भाषा-अभ्यास (Bhasha abhyas)"]
+      },
+      {
+        "no": 9,
+        "part": 1,
+        "title": "साखियाँ एवं सबद (Sakhiyan Evam Sabad - Kabir)",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शिल्प-सौंदर्य (Shilp-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 10,
+        "part": 1,
+        "title": "वाख (Vaakh - Lal Ded)",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शिल्प-सौंदर्य (Shilp-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 11,
+        "part": 1,
+        "title": "सवैये (Savaiye - Raskhan)",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शिल्प-सौंदर्य (Shilp-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 12,
+        "part": 1,
+        "title": "कैदी और कोकिला (Kaidi Aur Kokila - Makhanlal Chaturvedi)",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शिल्प-सौंदर्य (Shilp-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 13,
+        "part": 1,
+        "title": "ग्राम श्री (Gram Shree - Sumitranandan Pant)",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शिल्प-सौंदर्य (Shilp-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 14,
+        "part": 1,
+        "title": "मेघ आए (Megh Aaye - Sarveshwar Dayal Saxena)",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शिल्प-सौंदर्य (Shilp-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 15,
+        "part": 1,
+        "title": "यमराज की दिशा (Yamraj Ki Disha - Chandrakant Devtale)",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शिल्प-सौंदर्य (Shilp-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      },
+      {
+        "no": 16,
+        "part": 1,
+        "title": "बच्चे काम पर जा रहे हैं (Bacche Kaam Par Ja Rahe Hain - Rajesh Joshi)",
+        "topics": ["भाव-सौंदर्य (Bhaav-saundarya)", "शिल्प-सौंदर्य (Shilp-saundarya)", "शब्दार्थ (Shabdarth)", "अभ्यास-प्रश्न (Abhyas prashn)"]
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+/* Pathshala lesson engine animations & styles for classroom projector view
+   Applies to DialoguePopup, Model3D, McqCard, ImagePins, and SlideView */
+
+@keyframes pathshala-pop-left {
+  0% {
+    opacity: 0;
+    transform: scale(0.9) translateX(-18px);
+  }
+  70% {
+    opacity: 0.95;
+    transform: scale(1.02) translateX(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateX(0);
+  }
+}
+
+@keyframes pathshala-pop-right {
+  0% {
+    opacity: 0;
+    transform: scale(0.9) translateX(18px);
+  }
+  70% {
+    opacity: 0.95;
+    transform: scale(1.02) translateX(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateX(0);
+  }
+}
+
+@keyframes pathshala-pulse-ring {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.15);
+    opacity: 0.3;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+}
+
+@keyframes pathshala-spark-glow {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.08);
+  }
+}
+
+.pathshala-dialogue-pop-left {
+  animation: pathshala-pop-left 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.pathshala-dialogue-pop-right {
+  animation: pathshala-pop-right 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.pathshala-pulse-ring {
+  animation: pathshala-pulse-ring 2.4s ease-in-out infinite;
+}
+
+.pathshala-spark-glow {
+  animation: pathshala-spark-glow 3s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pathshala-dialogue-pop-left,
+  .pathshala-dialogue-pop-right,
+  .pathshala-pulse-ring,
+  .pathshala-spark-glow {
+    animation: none !important;
+    transition: opacity 150ms ease-out !important;
+    transform: none !important;
+  }
+}
